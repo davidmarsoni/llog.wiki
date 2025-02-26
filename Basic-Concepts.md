@@ -3,12 +3,36 @@
 This page is dedicated for the explaination of the basic concepts used in Llog. 
 
 ## LLMs
+LLM stand for Large Language Model which is an AI (Artificial Intelligence) model that has been trained on big and various large datasets in order to analyze, process and generate a corresponding answer to the intent of the user.
+This response will try to mimic the behaviour of real human.
+
+The LLMs are mostly based on neural network algorithms which are a part of deep learning. A neural network is a graph-like representation of a network composed of an input layers, multiple hidden layers and output layers. The following schema describes a basic neural network implementation: 
+
+![Neural network](Neural-network.png)
+
+Neural networks learn by adjusting the weights of connections (determining their importance) between neurons during training to refine their predictions. Thus it learns efficiently and thereby minimizes the errors between their predictions and actual data.
 
 ## Generative AI
+
+Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
+
+Actually, LLMs are more and more multi-modal which allows the user to upload an image and have responses in different format. E.g. if a user upload an image about a specific schema, the LLM will be able to understand and respond to the user. 
+
+In the context of **LlamaIndex**, generative AI plays a crucial role in the final step of the process. 
+
+After LlamaIndex retrieves and structures relevant external data, the AI uses this enhanced context to generate a comprehensive and accurate response.
+
+In more complex workflows, such as those involving AI agents and chain-of-thought reasoning, generative AI can be used at multiple stages to refactor, enhance, or correct different parts of the process. 
+
+For example, it can rephrase retrieved data, summarize content, review AI-generated responses of other agent, or refine intermediate steps before producing a final output.
+
+If you need more information about the concept behind the project your can refer to the <a href="#RAG_approach">RAG approach</a> section below.
 
 ## Agents
 
 ## Agentics App
+
+<a name="RAG_approach" />
 
 ## RAG approach
 

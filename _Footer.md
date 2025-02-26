@@ -1,0 +1,1 @@
+**An HES-SO Valais-Wallis project**

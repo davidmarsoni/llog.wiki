@@ -2,6 +2,15 @@
 
 This page is dedicated for the explaination of the basic concepts used in Llog. 
 
+## Contents
+- <a href="#LLMs">LLMs</a>
+- <a href="#Generative_AI">Generative AI</a>
+- <a href="#Agents">Agents</a>
+- <a href="#Agentics_App">Agentics App</a>
+- <a href="#RAG_approach">RAG approach</a>
+
+<a name="LLMs" />
+
 ## LLMs
 LLM stand for Large Language Model which is an AI (Artificial Intelligence) model that has been trained on big and various large datasets in order to analyze, process and generate a corresponding answer to the intent of the user.
 This response will try to mimic the behaviour of real human.
@@ -11,6 +20,8 @@ The LLMs are mostly based on neural network algorithms which are a part of deep 
 ![Neural network](Neural-network.png)
 
 Neural networks learn by adjusting the weights of connections (determining their importance) between neurons during training to refine their predictions. Thus it learns efficiently and thereby minimizes the errors between their predictions and actual data.
+
+<a name="Generative_AI" />
 
 ## Generative AI
 
@@ -28,7 +39,11 @@ For example, it can rephrase retrieved data, summarize content, review AI-genera
 
 If you need more information about the concept behind the project your can refer to the <a href="#RAG_approach">RAG approach</a> section below.
 
+<a name="Agents" />
+
 ## Agents
+
+<a name="Agentics_App" />
 
 ## Agentics App
 

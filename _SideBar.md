@@ -7,6 +7,9 @@
 * [Installation](https://github.com/davidmarsoni/Llog/wiki/Installation)
 * [Quick Start Guide](https://github.com/davidmarsoni/Llog/wiki/Quick-Start-Guide)
 
+## Technical Architecture
+* [Technical Architecture](https://github.com/davidmarsoni/Llog/wiki/Technical-Architecture)
+
 ## Usage
 * [Basic Concepts](https://github.com/davidmarsoni/Llog/wiki/Basic-Concepts)
 * [Configuration](https://github.com/davidmarsoni/Llog/wiki/Configuration)

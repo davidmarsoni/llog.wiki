@@ -62,13 +62,13 @@ The common solution of these problems is to provide as a part of the prompt of t
 The main benefits of using RAG are the following :
 
 - Reduce hallucinations.
-    
-    RAG allow to have a controlled information which is finely tune between retrieved content and generated content to maintain the best coherence and avoid hallucinations.
-    
+
+RAG allow to have a controlled information which is finely tune between retrieved content and generated content to maintain the best coherence and avoid hallucinations.
+
 - Up to date results
-    
-    The RAG approach relies on an external knowledge base to retrieve relevant information for the user. These bases can be updated all the time rather than being limited to the specific training the LLM has received. This allows the response to no longer be limited to the model's current knowledge.
-    
+
+The RAG approach relies on an external knowledge base to retrieve relevant information for the user. These bases can be updated all the time rather than being limited to the specific training the LLM has received. This allows the response to no longer be limited to the model's current knowledge.
+
 - Better context relevance, as we can rely on external specific resources to enhance our context it reduce the lack of the context of the LLM.
 
 More information about RAG can be found with the following links :

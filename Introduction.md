@@ -4,12 +4,11 @@ Llog is a research project focused on integrating large language models with cus
 
 ## Technology Stack
 
-- **Frontend**: Vue.js
-- **Backend**: Django
-- **API**: Django REST Framework
-- **Query framework**: LlamaIndex
+- **web framework**: Flask
+- **query framework**: LlamaIndex
 - **LLM models**: OpenAI and Claude
-- **Database**: TBD
+- **cloud storage**: Google Cloud Storage
+- **cloud deployment**: Google Cloud Run
 
 For detailed information about our technology choices and architecture, see the [Technical Architecture](https://github.com/davidmarsoni/Llog/wiki/Technical-Architecture) page.
 

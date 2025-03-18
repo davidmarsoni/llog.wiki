@@ -6,11 +6,19 @@ This page is dedicated to the technical architecture of Llog. It provides an ove
 
 ### Web framework: Flask
 
-Flask is a lightweight WSGI web application framework in Python. It is designed with simplicity and flexibility in mind, making it a grat choice for building our project.
+Flask is a lightweight WSGI web application framework in Python. It is designed with simplicity and flexibility in mind, making it a great choice for building our project.
 
 It allows us to create a simple and efficient web application with minimal overhead and deploy it easily on Google Cloud Run.
 
 ### Query framework: LlamaIndex
+
+[Llamaindex](https://github.com/run-llama/llama_index?tab=readme-ov-file) is a LLM contextualization framework which allow you to make use of different data sources to provide context to a chosen LLM.
+
+This framework, available in Python and TypeScript, that allow you the following:
+
+- Query LLMs with data taken from online or local resources through “Context Augmentation”.
+- Make use of agents, extending the reasoning by adding a layer compared to regular LLM prompts. A popular example of this is the Chinese [DeepSeek R1](https://www.deepseek.com/) or OpenAI's [ChatGPT o3-mini](https://openai.com/index/openai-o3-mini/), which provide a chain-of-thought using said agents.
+- Add another additional layer on agents by creating workflows, which use a multitude of steps and agents to complete complex tasks.
 
 ### LLM models: OpenAI and Claude
 

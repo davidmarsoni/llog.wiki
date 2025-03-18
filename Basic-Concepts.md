@@ -43,9 +43,23 @@ If you need more information about the concept behind the project your can refer
 
 ## Agents
 
+An AI agent is a software system or program that takes on the role of an assistant, which performs complex tasks on behalf of a user or another system. And in the context of large language models (LLMs), traditional models have three main flaws:
+
+1. **Simple reasoning :** they are limited in their reasoning by the data they are trained with, and they struggle with complex programs due to their rigid workflows. 
+2. **Out of touch :** As time passes, their knowledge grows more and more outdated if it’s not manually refreshed. 
+3. **No memory :**  they do not keep instances of past interactions with their users to learn from them.
+
+To address these challenges, AI agents can provide the following strengths :
+
+1. **Extended reasoning** :  Agents act as another layer of intelligence on top of standard LLM prompts, an additional step in which they break down problems before tackling them, retrieve external data, and dynamically adjust the following workflow and approach based on context. This allows LLMs to go beyond static training data and engage in more complex queries.
+2. **Keeping knowledge up to date**: By integrating with external data sources, APIs, and real-time information retrieval systems, agents let LLMs access fresh knowledge and stay relevant even after their initial training. 
+3. **Memory and adaptation** : Some agents can maintain a history of user interactions, allowing them to learn and tailor responses over time, improving personalization and efficiency of the LLM model.
+
 <a name="Agentics_App" />
 
 ## Agentics App
+
+
 
 <a name="RAG_approach" />
 

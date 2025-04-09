@@ -44,3 +44,23 @@ Google Cloud Run also have a good enough free tier to host our project. To have 
 
 ## Project Architecture
 
+![Architecture Diagram](<Architecture Diagram.png>)
+
+The architecture of our project is based on the following components:
+
+## Rag (Retrieval-Augmented Generation) part
+
+This part is composed of 2 foollowing components:
+
+- The text data source import, which is done by parcing the document and then generating the index file, metadata file and the data file.
+- The Notion page or database import, which is done by parcing the notion page via the notion API and then generating the index file, metadata file and the data file.
+
+After created the 3 files, the data is stored in the Google Cloud Storage bucket.
+
+To be able to generate complex metadata for the files we use a prompt to a OpenAI model to generate complete metadata for the files.
+
+## Agentic app
+
+TODO
+
+

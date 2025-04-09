@@ -22,3 +22,9 @@
 
 * [Core API](https://github.com/davidmarsoni/Llog/wiki/Core-API)
 * [Advanced Features](https://github.com/davidmarsoni/Llog/wiki/Advanced-Features)
+
+## Alternative 
+
+- [Open AI agent System](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent-System)
+- [LangChain](https://github.com/davidmarsoni/Llog/wiki/LangChain)
+- [Onpen web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)

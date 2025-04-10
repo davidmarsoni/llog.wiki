@@ -8,7 +8,7 @@
 
 ## What is Llog?
 
-Llog is a Project devlopped durring a HES-SO Valais-Wallis 63-51 Emerging technologies course.
+Llog is a Project developed during a HES-SO Valais-Wallis 63-51 Emerging technologies course.
 It is a simple custom chatbot that is connected to private data and public data to enhance the user experience. This chatbot will also be able to resonate trough a chain of thoughts to provide a more human-like interaction and creating a better more structured answer.
 
 <a name="purpose" />
@@ -22,5 +22,5 @@ Llog is a project that aims to create a chatbot that can provide more accurate a
 ## What Problem Does Llog Solve?
 
 Llog aims to solve the problem of providing accurate and relevant answers to user specific queries by leveraging private and public data. This will avoid the problem of hallucination or generating false information.
-Having a chatbot that give relevant and accurate answers to user queries is a big problem in the field of AI.
-E.g. if the chatbot give false information about medical or legal information, it can have a big impact on the user.
+Having a chatbot that gives relevant and accurate answers to user queries is a big problem in the field of AI.
+E.g. if the chatbot gives false information about medical or legal information, it can have a big impact on the user.

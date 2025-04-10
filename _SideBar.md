@@ -21,7 +21,6 @@
 ## API Reference
 
 * [Core API](https://github.com/davidmarsoni/Llog/wiki/Core-API)
-* [Advanced Features](https://github.com/davidmarsoni/Llog/wiki/Advanced-Features)
 
 ## Alternative 
 

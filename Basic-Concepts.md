@@ -60,6 +60,16 @@ To address these challenges, AI agents can provide the following strengths :
 ## Agentics App
 
 
+An Agentic App is an application powered by combining multiple AI agents, each specialized in one task, enabling dynamic problem-solving and personalized custom-made interactions to handle complex workflows more easily. 
+
+### **Examples of AI Agents in an Agentic App:**
+
+- **Research Agent** – Fetches and summarizes up-to-date information.
+- **Coding Agent** – Writes, debugs, and optimizes code.
+- **Task Automation Agent** – Automates workflows and repetitive tasks.
+- **Data Analysis Agent** – Processes and interprets large datasets.
+- **Personal Assistant Agent** – Manages schedules, reminders, and personal tasks.
+- **Customer Support Agent** – Handles inquiries and troubleshooting.
 
 <a name="RAG_approach" />
 

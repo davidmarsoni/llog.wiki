@@ -1,0 +1,85 @@
+# LangChain
+
+![LangChain](langchain.png)
+
+LangChain is a framework designed to simplify the development of applications powered by LLMs. It provides tools and abstractions to streamline the integration of language models into your projects.
+
+## Features
+
+LangChain offers a variety of features to enhance your LLM applications.
+For our alternative analysis we will focus on the following features that are the most relevant for our use case:
+
+![LangChain Features](langchain-features.png)
+
+- **Integration**: LangChain integrates with various LLMs, including OpenAI, Hugging Face, and others.
+- **LangChain** : Provides a framework for building applications powered by LLMs.
+- **LangGraph** : A tool for building agents that can interact with various APIs and data sources.
+
+## Architecture of the libraries
+
+- **langchain-core**: Base abstractions for chat models and other components.
+- **Integration packages** (e.g. `langchain-openai`, `langchain-anthropic`, etc.): Important integrations have been split into lightweight packages that are co-maintained by the LangChain team and the integration developers.
+- **langchain**: Chains, agents, and retrieval strategies that make up an application's cognitive architecture.
+- **langchain-community**: Third-party integrations that are community maintained.
+- **langgraph**: Orchestration framework for combining LangChain components into production-ready applications with persistence, streaming, and other key features.
+
+## Integration
+
+LangChain integrates with various LLMs, including OpenAI, Claude,Google, Meta and more. It also supports various data sources and APIs, allowing you to build applications that can interact with different systems.
+
+## LangChain
+
+To have a better understanding of the LangChain framework,you can click on the flowing link that will show you a ipynb notebook with a simple example of how to use LangChain to create a conversational agent.
+
+[LangChain Example Notebook](TODO)
+
+Lang chain also provide tool to create simple agents that can be used to perform specific tasks. the following notebook will show you how to create a simple agent using LangChain.
+
+[LangChain Agent Example Notebook](TODO)
+
+## LangGraph
+
+LangGraph is a tool for building agents that can interact with various APIs and data sources. It provides a framework for creating agents that can perform tasks autonomously, making it easier to build complex applications.
+
+To help you get started with LangGraph, we have created a simple example notebook that demonstrates how to build an agentic application using LangGraph. This notebook will guide you through the process of creating an simple multi-agent application that can perform tasks autonomously.
+
+[LangGraph Example Notebook](TODO)
+
+## Comparison with LlamaIndex
+
+Both LangChain and LlamaIndex are frameworks designed to work with LLMs, and in general have similar features. However, there are some differences between the two frameworks.
+
+LangChain is more focused on providing a comprehensive framework for building applications powered by LLMs, as it provide a wide range of features and integrations.
+
+LlamaIndex, on the other hand, is more focused on providing a framework for contextualizing LLMs with data sources, allowing you to build applications that can interact with different systems. 
+
+LLamaIndex is better at indexing and querying data, while LangChain is better at building applications.
+
+To have a deeper understanding of the differences between the two frameworks, you can refer to the following link:
+
+- [LangChain vs LlamaIndex: A Detailed Comparison - Datacamp](https://www.datacamp.com/blog/langchain-vs-llamaindex)
+- [LlamaIndex vs LangChain: What's the difference? - IBM](https://www.ibm.com/think/topics/llamaindex-vs-langchain)
+- [Choosing Between LlamaIndex and LangChain - DigitalOcean](https://www.digitalocean.com/community/tutorials/llamaindex-vs-langchain-for-deep-learning)
+
+## Conclusion
+
+LangChain is a powerful framework for building applications powered by LLMs. However for our project LlamaIndex is a better fit as it is more powerful for indexing and querying data, while LangChain is better at building applications.
+
+Our main goal is really to provide a application that can interact with different sources of data, and LlamaIndex is better suited for this task.
+
+## Going even further
+
+As all LLMs, LangChain can be used on it's own, but you can add other frameworks to make your workflows even more performant to complete complex tasks.
+
+The official LangChain documentation proposes the following for their environment :
+
+- [LangGraph](https://langchain-ai.github.io/langgraph/) - Builds agents.
+- [LangGraph Platform](https://langchain-ai.github.io/langgraph/concepts/#langgraph-platform) - Deploys and scale agents
+- [LangGraph Studio](https://langchain-ai.github.io/langgraph/concepts/langgraph_studio/)-  Adds visualization to your coding for a better developpement experience.
+
+
+## Resources
+
+- [Official Documentation](https://python.langchain.com/api_reference/)
+
+- [GitHub Repository](https://github.com/langchain-ai/langchain)

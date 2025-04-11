@@ -27,15 +27,13 @@ Neural networks learn by adjusting the weights of connections (determining their
 
 Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
 
-Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
+Actually, LLMs are more and more multi-modal which allows the user to upload an image and have responses in different format. E.g. if a user upload an image about a specific schema, the LLM will be able to understand and respond to the user.
 
-Actually, LLMs are more and more multi-modal which allows the user to upload an image and have responses in different format. E.g. if a user upload an image about a specific schema, the LLM will be able to understand and respond to the user. 
-
-In the context of **LlamaIndex**, generative AI plays a crucial role in the final step of the process. 
+In the context of **LlamaIndex**, generative AI plays a crucial role in the final step of the process.
 
 After LlamaIndex retrieves and structures relevant external data, the AI uses this enhanced context to generate a comprehensive and accurate response.
 
-In more complex workflows, such as those involving AI agents and chain-of-thought reasoning, generative AI can be used at multiple stages to refactor, enhance, or correct different parts of the process. 
+In more complex workflows, such as those involving AI agents and chain-of-thought reasoning, generative AI can be used at multiple stages to refactor, enhance, or correct different parts of the process.
 
 For example, it can rephrase retrieved data, summarize content, review AI-generated responses of other agent, or refine intermediate steps before producing a final output.
 
@@ -47,14 +45,14 @@ If you need more information about the concept behind the project your can refer
 
 An AI agent is a software system or program that takes on the role of an assistant, which performs complex tasks on behalf of a user or another system. And in the context of large language models (LLMs), traditional models have three main flaws:
 
-1. **Simple reasoning :** they are limited in their reasoning by the data they are trained with, and they struggle with complex programs due to their rigid workflows. 
-2. **Out of touch :** As time passes, their knowledge grows more and more outdated if it’s not manually refreshed. 
-3. **No memory :**  they do not keep instances of past interactions with their users to learn from them.
+1. **Simple reasoning :** they are limited in their reasoning by the data they are trained with, and they struggle with complex programs due to their rigid workflows.
+2. **Out of touch :** As time passes, their knowledge grows more and more outdated if it’s not manually retrained.
+3. **No memory :**  They do not keep instances of past interactions with their users to learn from them.
 
 To address these challenges, AI agents can provide the following strengths :
 
-1. **Extended reasoning** :  Agents act as another layer of intelligence on top of standard LLM prompts, an additional step in which they break down problems before tackling them, retrieve external data, and dynamically adjust the following workflow and approach based on context. This allows LLMs to go beyond static training data and engage in more complex queries.
-2. **Keeping knowledge up to date**: By integrating with external data sources, APIs, and real-time information retrieval systems, agents let LLMs access fresh knowledge and stay relevant even after their initial training. 
+1. **Extended reasoning** : Agents act as another layer of intelligence on top of standard LLM prompts, an additional step in which they break down problems before tackling them, retrieve external data, and dynamically adjust the following workflow and approach based on context. This allows LLMs to go beyond static training data and engage in more complex queries.
+2. **Keeping knowledge up to date**: By integrating with external data sources, APIs, and real-time information retrieval systems, agents let LLMs access fresh knowledge and stay relevant even after their initial training.
 3. **Memory and adaptation** : Some agents can maintain a history of user interactions, allowing them to learn and tailor responses over time, improving personalization and efficiency of the LLM model.
 
 <a name="Agentics_App" />
@@ -120,4 +118,6 @@ The query is the version of the user prompt to optimize search phrases to retrie
 
 Personal sources
 
-- https://aws.amazon.com/what-is/retrieval-augmented-generation/
+- [https://aws.amazon.com/what-is/retrieval-augmented-generation/](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+
+

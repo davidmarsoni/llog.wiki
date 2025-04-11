@@ -20,13 +20,13 @@ This framework, available in Python and TypeScript, that allow you the following
 - Make use of agents, extending the reasoning by adding a layer compared to regular LLM prompts. A popular example of this is the Chinese [DeepSeek R1](https://www.deepseek.com/) or OpenAI's [ChatGPT o3-mini](https://openai.com/index/openai-o3-mini/), which provide a chain-of-thought using said agents.
 - Add another additional layer on agents by creating workflows, which use a multitude of steps and agents to complete complex tasks.
 
-### LLM models: OpenAI and Claude
+### LLM model: OpenAI
 
-OpenAI and Claude are two of the most advanced LLMs available today. They are used to process the user queries and generate responses.
+OpenAI is one of the most popular LLM providers. It provides a wide range of models, including the GPT-3.5 and GPT-4 models.
 
-We have decided to use both models in our project to make the most of their capabilities and provide the best possible user experience.
+We have decided to use this model in our project to make use of the latest advancements in LLM technology. OpenAI api is really easy to use and provides a lot of features that are really useful for our project.
 
-For more information about the pricing of these models, you can refer to the [OpenAI pricing page](https://platform.openai.com/docs/pricing) and the [Claude pricing page](https://www.anthropic.com/pricing#anthropic-api).
+For more information about the pricing of these models, you can refer to the [OpenAI pricing page](https://platform.openai.com/docs/pricing).
 
 ### Cloud storage: Google Cloud Storage
 
@@ -48,7 +48,7 @@ Google Cloud Run also have a good enough free tier to host our project. To have 
 
 The architecture of our project is based on the following components:
 
-## Rag (Retrieval-Augmented Generation) part
+## Rag (Retrieval-Augmented Generation) 
 
 This part is composed of 2 following components:
 

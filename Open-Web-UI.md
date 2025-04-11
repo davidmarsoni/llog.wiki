@@ -22,10 +22,13 @@ Open WebUI offers a variety of features to enhance your LLM applications. For ou
 Open WebUI can be installed using pip. To install it, run the following command:
 
 1. Install the package using pip:
+
 ```bash
 pip install open-webui
 ```
+
 2. Run the application:
+
 ```bash
 python -m open_webui
 ```
@@ -139,6 +142,9 @@ Here below is the result of the query:
 ![Open WebUI Knowledge Base Query](img/openwebui-knowledge-base-query.png)
 
 This result is a bit disapointing as this model isn't really performant and the result is not really relevant. But is demonstrate the hability of Open WebUI to be able to query a local model and use a local storage as the a knowledge base.We can clearly see that the response is based on the knowledge base and not on the model but the understanding of the knowledge base is not really good.
+
+Here below is the thought process of the model and we can see that the model has started well but then it has lost the meaning of the question and the context.
+![Open WebUI Knowledge Base Query Thought Process](img/openwebui-knowledge-base-query-thought-process.png)
 
 N.B. using local model is often way slower than using remote models. But local model are free and does not have restriction or censorship.
 

@@ -1,6 +1,6 @@
 # LangChain
 
-![LangChain](langchain.png)
+![LangChain](img/langchain.png)
 
 LangChain is a framework designed to simplify the development of applications powered by LLMs. It provides tools and abstractions to streamline the integration of language models into your projects.
 
@@ -9,7 +9,7 @@ LangChain is a framework designed to simplify the development of applications po
 LangChain offers a variety of features to enhance your LLM applications.
 For our alternative analysis we will focus on the following features that are the most relevant for our use case:
 
-![LangChain Features](langchain-features.png)
+![LangChain Features](img/langchain-features.png)
 
 - **Integration**: LangChain integrates with various LLMs, including OpenAI, Hugging Face, and others.
 - **LangChain** : Provides a framework for building applications powered by LLMs.

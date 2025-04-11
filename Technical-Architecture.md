@@ -12,7 +12,7 @@ It allows us to create a simple and efficient web application with minimal overh
 
 ### Query framework: LlamaIndex
 
-[Llamaindex](https://github.com/run-llama/llama_index?tab=readme-ov-file) is a LLM contextualization framework which allow you to make use of different data sources to provide context to a chosen LLM.
+[Llamaindex](https://github.com/run-llama/llama_index?tab=readme-ov-file) is an LLM contextualization framework which allows you to make use of different data sources to provide context to a chosen LLM.
 
 This framework, available in Python and TypeScript, that allow you the following:
 
@@ -44,23 +44,22 @@ Google Cloud Run also have a good enough free tier to host our project. To have 
 
 ## Project Architecture
 
-![Architecture Diagram](<Architecture Diagram.png>)
+![Architecture Diagram](<img/architecture-diagram.png>)
 
 The architecture of our project is based on the following components:
 
 ## Rag (Retrieval-Augmented Generation) part
 
-This part is composed of 2 foollowing components:
+This part is composed of 2 following components:
 
-- The text data source import, which is done by parcing the document and then generating the index file, metadata file and the data file.
-- The Notion page or database import, which is done by parcing the notion page via the notion API and then generating the index file, metadata file and the data file.
+- The text data source import, which is done by parsing the document and then generating the index file, metadata file and the data file.
+- The Notion page or database import, which is done by parsing the notion page via the notion API and then generating the index file, metadata file and the data file.
 
-After created the 3 files, the data is stored in the Google Cloud Storage bucket.
+After creating the 3 files, the data is stored in the Google Cloud Storage bucket.
 
-To be able to generate complex metadata for the files we use a prompt to a OpenAI model to generate complete metadata for the files.
+To be able to generate complex metadata for the files we use a prompt to an OpenAI model to generate complete metadata for the files.
 
 ## Agentic app
 
-TODO
 
 

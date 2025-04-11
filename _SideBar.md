@@ -22,8 +22,8 @@
 
 * [Core API](https://github.com/davidmarsoni/Llog/wiki/Core-API)
 
-## Alternative 
+## Alternatives
 
-- [Open AI agent System](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent-System)
-- [LangChain](https://github.com/davidmarsoni/Llog/wiki/LangChain)
-- [Onpen web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)
+* [Open AI agent](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent)
+* [LangChain](https://github.com/davidmarsoni/Llog/wiki/LangChain)
+* [Onpen web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)

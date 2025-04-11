@@ -17,13 +17,15 @@ This response will try to mimic the behaviour of real human.
 
 The LLMs are mostly based on neural network algorithms which are a part of deep learning. A neural network is a graph-like representation of a network composed of an input layers, multiple hidden layers and output layers. The following schema describes a basic neural network implementation: 
 
-![Neural network](Neural-network.png)
+![Neural network](img/neural-network.png)
 
 Neural networks learn by adjusting the weights of connections (determining their importance) between neurons during training to refine their predictions. Thus it learns efficiently and thereby minimizes the errors between their predictions and actual data.
 
 <a name="Generative_AI" />
 
 ## Generative AI
+
+Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
 
 Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
 
@@ -62,7 +64,8 @@ To address these challenges, AI agents can provide the following strengths :
 
 An Agentic App is an application powered by combining multiple AI agents, each specialized in one task, enabling dynamic problem-solving and personalized custom-made interactions to handle complex workflows more easily. 
 
-### **Examples of AI Agents in an Agentic App:**
+### **Examples of AI Agents in an### **Exmple:**
+s of AI Agents in an Agentic App:**
 
 - **Research Agent** – Fetches and summarizes up-to-date information.
 - **Coding Agent** – Writes, debugs, and optimizes code.
@@ -97,15 +100,15 @@ The RAG approach relies on an external knowledge base to retrieve relevant infor
 
 More information about RAG can be found with the following links :
 
-- https://www.databricks.com/glossary/retrieval-augmented-generation-rag
-- https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/
-- https://research.ibm.com/blog/retrieval-augmented-generation-RAG
+- [https://www.databricks.com/glossary/retrieval-augmented-generation-rag](https://www.databricks.com/glossary/retrieval-augmented-generation-rag)
+- [https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/](https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/)
+- [https://research.ibm.com/blog/retrieval-augmented-generation-RAG](https://research.ibm.com/blog/retrieval-augmented-generation-RAG)
 
 ### RAG in detail
 
 The best way to explain you the detail of the RAG approach is by using a visual way. Here below is a schema that explain the main step of the RAG approach.
 
-![RAG - Diagram](<RAG - Diagram.png>)
+![RAG - Diagram](<img/rag-diagram.png>)
 
 1. First, the user will ask a prompt (question) to the user interface.
 2. Next, this the query will be used to search relevant Information with the data it have available .

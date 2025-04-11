@@ -1,4 +1,4 @@
-![Cover page](cover.png)
+![Cover page](img/cover.png)
 
 1. <a href="#what">What is Llog?</a>
 2. <a href="#purpose">What is Llog for?</a>

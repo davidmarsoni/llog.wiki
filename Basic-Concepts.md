@@ -27,7 +27,7 @@ Neural networks learn by adjusting the weights of connections (determining their
 
 Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
 
-Actually, LLMs are more and more multi-modal which allows the user to upload an image and have responses in different format. E.g. if a user upload an image about a specific schema, the LLM will be able to understand and respond to the user.
+Actually, LLMs are more and more multimodal which allows the user to upload an image and have responses in different format. E.g. if a user upload an image about a specific schema, the LLM will be able to understand and respond to the user.
 
 In the context of **LlamaIndex**, generative AI plays a crucial role in the final step of the process.
 

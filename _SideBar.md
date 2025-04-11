@@ -26,4 +26,4 @@
 
 * [Open AI agent](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent)
 * [LangChain](https://github.com/davidmarsoni/Llog/wiki/LangChain)
-* [Onpen web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)
+* [Open web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)

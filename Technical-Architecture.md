@@ -48,7 +48,7 @@ Google Cloud Run also have a good enough free tier to host our project. To have 
 
 The architecture of our project is based on the following components:
 
-## Rag (Retrieval-Augmented Generation) 
+## Rag (Retrieval-Augmented Generation)
 
 This part is composed of 2 following components:
 
@@ -61,5 +61,15 @@ To be able to generate complex metadata for the files we use a prompt to an Open
 
 ## Agentic app
 
+The agents part is composed of 3 agents:
 
-
+- The query agent, which as 4 tools:
+  - **analyze query** : allow the model to see if the query can be answered direcly with the data available in history context or if it needs to query the data source.
+  - **metadata search** : allow the agent to filter the indexes on metadata to get the most relevant indexes.
+  - **context search** : allow the agent to filter the content of the indexes to get the most relevant content.
+  - **web search** : allow the agent to search the web with tavily to get the most relevant content.
+- The review agent, which as 3 tools:
+  - **context checker** : allow the agent to check if the generated answer match the context of the question.
+  - **instruction checker** : allow the agent to check if the generated answer match the instruction of the question. for example if the question is to write a code, the agent will check if the generated answer is a code or not. or if the user ask to respond in a specific language, the agent will check if the generated answer is in the right language.
+  - **word counter** : allow the agent to check if the number of words generated match the user request. for example if the user ask to generate a text of 100 words, the agent will check if the generated answer is 100 words or not.
+- the write agent, which as no tool but have a custom prompt that he has to follow to generate the answer. This agent is used to generate the final answer for the user.

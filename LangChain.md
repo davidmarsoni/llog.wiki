@@ -37,6 +37,10 @@ LangChain also provide tool to create simple agents that can be used to perform 
 
 [LangChain Agent Example Notebook](TODO)
 
+Langchain provide also a rudimentary way to create multi-agent applications. The following notebook will show you how to create a simple multi-agent application using LangChain.
+
+[LangChain Multi-Agent Example Notebook](TODO)
+
 ## LangGraph
 
 LangGraph is a tool for building agents that can interact with various APIs and data sources. It provides a framework for creating agents that can perform tasks autonomously, making it easier to build complex applications.

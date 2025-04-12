@@ -7,7 +7,7 @@ LangChain is a framework designed to simplify the development of applications po
 ## Features
 
 LangChain offers a variety of features to enhance your LLM applications.
-For our alternative analysis we will focus on the following features that are the most relevant for our use case:
+For our alternative analysis, we will focus on the following features that are the most relevant for our use case:
 
 ![LangChain Features](img/langchain-features.png)
 
@@ -25,15 +25,15 @@ For our alternative analysis we will focus on the following features that are th
 
 ## Integration
 
-LangChain integrates with various LLMs, including OpenAI, Claude,Google, Meta and more. It also supports various data sources and APIs, allowing you to build applications that can interact with different systems.
+LangChain integrates with various LLMs, including OpenAI, Claude, Google, Meta and more. It also supports various data sources and APIs, allowing you to build applications that can interact with different systems.
 
 ## LangChain
 
-To have a better understanding of the LangChain framework,you can click on the flowing link that will show you a ipynb notebook with a simple example of how to use LangChain to create a conversational agent.
+To have a better understanding of the LangChain framework, you can click on the following link that will show you a ipynb notebook with a simple example on how to use LangChain to create a conversational agent.
 
 [LangChain Example Notebook](TODO)
 
-Lang chain also provide tool to create simple agents that can be used to perform specific tasks. the following notebook will show you how to create a simple agent using LangChain.
+LangChain also provide tool to create simple agents that can be used to perform specific tasks. the following notebook will show you how to create a simple agent using LangChain.
 
 [LangChain Agent Example Notebook](TODO)
 
@@ -55,7 +55,7 @@ LlamaIndex, on the other hand, is more focused on providing a framework for cont
 
 LLamaIndex is better at indexing and querying data, while LangChain is better at building applications.
 
-To have a deeper understanding of the differences between the two frameworks, you can refer to the following link:
+To have a deeper understanding of the differences between the two frameworks, you can refer to the following links:
 
 - [LangChain vs LlamaIndex: A Detailed Comparison - Datacamp](https://www.datacamp.com/blog/langchain-vs-llamaindex)
 - [LlamaIndex vs LangChain: What's the difference? - IBM](https://www.ibm.com/think/topics/llamaindex-vs-langchain)
@@ -63,9 +63,11 @@ To have a deeper understanding of the differences between the two frameworks, yo
 
 ## Conclusion
 
-LangChain is a powerful framework for building applications powered by LLMs. However for our project LlamaIndex is a better fit as it is more powerful for indexing and querying data, while LangChain is better at building applications.
+LangChain is a powerful framework for building applications powered by LLMs. However for our project, LlamaIndex is a better fit as it is more powerful for indexing and querying data, while LangChain is better at building applications.
 
-Our main goal is really to provide a application that can interact with different sources of data, and LlamaIndex is better suited for this task.
+Our main goal is really to provide a application that can interact with different data sources, and LlamaIndex is better suited for this task.
+
+While LangChain would have been a possible alternative, its relative weakness in indexing and querying is noticeable.
 
 ## Going even further
 
@@ -75,7 +77,7 @@ The official LangChain documentation proposes the following for their environmen
 
 - [LangGraph](https://langchain-ai.github.io/langgraph/) - Builds agents.
 - [LangGraph Platform](https://langchain-ai.github.io/langgraph/concepts/#langgraph-platform) - Deploys and scale agents
-- [LangGraph Studio](https://langchain-ai.github.io/langgraph/concepts/langgraph_studio/)-  Adds visualization to your coding for a better developpement experience.
+- [LangGraph Studio](https://langchain-ai.github.io/langgraph/concepts/langgraph_studio/)-  Adds visualization to your coding for a better development experience.
 
 
 ## Resources

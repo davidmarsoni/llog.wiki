@@ -20,6 +20,10 @@ This framework, available in Python and TypeScript, that allow you the following
 - Make use of agents, extending the reasoning by adding a layer compared to regular LLM prompts. A popular example of this is the Chinese [DeepSeek R1](https://www.deepseek.com/) or OpenAI's [ChatGPT o3-mini](https://openai.com/index/openai-o3-mini/), which provide a chain-of-thought using said agents.
 - Add another additional layer on agents by creating workflows, which use a multitude of steps and agents to complete complex tasks.
 
+### Tavily
+
+Tavily is a web search engine that allows you to search the web for information. It is used in our project to provide a web search tool for our agents.
+
 ### LLM model: OpenAI
 
 OpenAI is one of the most popular LLM providers. It provides a wide range of models, including the GPT-3.5 and GPT-4 models.
@@ -36,7 +40,7 @@ In our project, we use Google Cloud Storage to store the cached data files of ou
 
 More information about the Google Cloud Storage pricing can be found on the [Google Cloud Storage pricing page](https://cloud.google.com/storage/pricing#europe).
 
-## Cloud deployment: Google Cloud Run
+### Cloud deployment: Google Cloud Run
 
 Google Cloud Run is a fully managed compute platform that automatically scales your stateless containers. It is used to deploy our project on the cloud.
 

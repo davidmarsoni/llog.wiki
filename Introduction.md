@@ -1,11 +1,11 @@
 ## General Information
 
-Llog is a research project focused on integrating large language models with customized data sources for intelligent information retrieval and processing.
+Llog is a research project focused on integrating large language models with customized data sources for intelligent information retrieval and processing using agentic systems. The project is developed as part of the HES-SO Valais-Wallis 63-51 Emerging Technologies course.
 
 ## Technology Stack
 
 - **Web framework**: Flask
-- **Query framework**: LlamaIndex
+- **Query framework**: LlamaIndex, Tavily
 - **LLM models**: OpenAI
 - **Cloud storage**: Google Cloud Storage
 - **Cloud deployment**: Google Cloud Run

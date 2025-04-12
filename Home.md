@@ -15,7 +15,7 @@ It is a custom chatbot that is connected to private data and public data to enha
 
 ## What Is Llog For?
 
-Llog is a project that aims to create a chatbot that can provide more accurate and relevant answers to user queries by leveraging private data and public data. The private data will mostly be a Notion integration that contains notes about the 3 last years of the HES-SO Valais-Wallis courses. The public data will be mostly internet or pre-trained data.
+Llog is a project that aims to create a chatbot that can provide more accurate and relevant answers to user queries by leveraging private data and public data. The private data will mostly be a Notion integration that contains notes about the 3 last years of the HES-SO Valais-Wallis courses. The public data will be mostly internet or pre-trained data. We will also add some other data sources such as pdf or text files.
 
 <a name="problem" />
 

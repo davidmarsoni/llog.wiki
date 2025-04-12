@@ -1,5 +1,13 @@
 Cost are an important point to consider when we are using LLM and Cloud services. In this section we will explain the cost of the different services used in the project and how to reduce them.
 
+## Tavily
+
+Tavily is a web search engine that allows you to search the web for information. It is used in our project to provide a web search tool for our agents.
+
+The cost of the Tavily API is free for the first 1000 requests per month. After that, the cost is 0.008 dollars per request. As our project is not used by real users, we won't exceed the free tier of the Tavily API.
+
+If you want to have more information about the Tavily API pricing, you can check the official documentation [here](https://tavily.com/#pricing).
+
 ## OpenAI API
 
 The OpenAI API is mostly a paid servie. The actual free tier is so limited that it is not possible to use it for a real project. 

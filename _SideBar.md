@@ -17,6 +17,7 @@
 * [Basic Concepts](https://github.com/davidmarsoni/Llog/wiki/Basic-Concepts)
 * [Configuration](https://github.com/davidmarsoni/Llog/wiki/Configuration)
 * [Examples](https://github.com/davidmarsoni/Llog/wiki/Examples)
+* [Costs](https://github.com/davidmarsoni/Llog/wiki/Costs)
 
 ## API Reference
 
@@ -27,3 +28,7 @@
 * [Open AI agent](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent)
 * [LangChain](https://github.com/davidmarsoni/Llog/wiki/LangChain)
 * [Open web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)
+
+## Deployed version of the project
+
+* [Llog](https://flask-app-856673675157.us-central1.run.app/files/view)

@@ -25,9 +25,9 @@
 
 ## Alternatives
 
-* [Open AI agent](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent)
+* [OpenAI Agent](https://github.com/davidmarsoni/Llog/wiki/Open-AI-Agent)
 * [LangChain](https://github.com/davidmarsoni/Llog/wiki/LangChain)
-* [Open web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)
+* [Open Web UI](https://github.com/davidmarsoni/Llog/wiki/Open-Web-UI)
 
 ## Deployed version of the project
 

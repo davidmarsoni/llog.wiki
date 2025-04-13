@@ -1,10 +1,10 @@
 ![Open AI](img/open-ai.png)
 
-OpenAI has recently released a new set of tools to build agentic applications. This new set of tools is called the Open-AI Agent System. It is a framework that allows you to build applications that can perform tasks autonomously, using LLMs and other tools.
+OpenAI has recently released a new set of tools to build agentic applications. This new set of tools is called the OpenAI Agent System. It is a framework that allows you to build applications that can perform tasks autonomously, using LLMs and other tools.
 
 ## :sparkles: Features
 
-The Open-AI Agent System offers a variety of features to enhance your agentic applications:
+The OpenAI Agent System offers a variety of features to enhance your agentic applications:
 
 - **Responses API**: OpenAI's new API primitive for leveraging built-in tools to build agents
 - **Multimodal capabilities**: Support for text, images, and other data types
@@ -22,23 +22,23 @@ The Responses API is OpenAI's new API primitive for leveraging built-in tools to
 - **Simpler polymorphism**: Easier handling of different response types
 - **Intuitive streaming events**: Real-time processing of model outputs
 - **SDK helpers**: Utilities like `response.output_text` to easily access the model's text output
-- **Multi-tool support**: Ability to use multiple tools and models turns in a single API call
+- **Multi-tool support**: Ability to use multiple tools and model turns in a single API call
 
-The Responses API allows developers to integrate OpenAI models and built-in tools into their applications without the complexity of connecting multiple APIs or external application. It also facilitates data storage on OpenAI for performance evaluation using features like tracing and evaluations.
+The Responses API allows developers to integrate OpenAI models and built-in tools into their applications without the complexity of connecting multiple APIs or external applications. It also facilitates data storage on OpenAI for performance evaluation using features like tracing and evaluations.
 
 ### :computer: Example Implementation
 
-To help you get started with the Responses API, here's a simple Ipynb notebook example:
+To help you get started with the Responses API, here's a simple IPYNB notebook example:
 
 [Basic example of using the Responses API](TODO)
 
 ## :toolbox: Built-in Tools
 
-The Open-AI Agent System provides several built-in tools that enable agents to perform various tasks efficiently.
+The OpenAI Agent System provides several built-in tools that enable agents to perform various tasks efficiently.
 
 ### :mag: Web Search
 
-Web search is available as a tool in the Responses API when using gpt-4o and gpt-4o-mini. It provides up-to-date answers with clear citations from the web.
+Web search is available as a tool in the Responses API when using GPT-4o and GPT-4o-mini. It provides up-to-date answers with clear citations from the web.
 
 #### :star: Features
 
@@ -107,8 +107,8 @@ response = client.responses.create(
 print(response.output)
 ```
 
-This example as be copied from the official OpenAI documentation as we are unable to test it on our side due to the tier limitation of this feature. 
-> We need to be a Tier 3 user, which correspond to a 100CHF investment in OpenAI API usage.
+This example has been copied from the official OpenAI documentation as we were unable to test it on our side due to the tier limitations of this feature.
+> We need to be a Tier 3 user, which corresponds to a 100 CHF investment in OpenAI API usage.
 
 Here is the official link to the example: [Computer Use Example](https://platform.openai.com/docs/guides/tools-computer-use)
 
@@ -125,7 +125,7 @@ The Agents SDK is an open-source tool that simplifies orchestrating multi-agent 
 
 ### :computer: Example Implementation
 
-Here is a ipynb notebook example of how to use the Agents SDK:
+Here is an IPYNB notebook example of how to use the Agents SDK:
 
 [Simple example of using the Agents SDK](TODO)
 
@@ -144,15 +144,15 @@ OpenAI's Agent System and LlamaIndex are both powerful frameworks for building a
 
 OpenAI's Agent System is more focused on providing a comprehensive set of built-in tools and features for building agents, while LlamaIndex is more focused on providing a framework for contextualizing LLMs with data sources.
 
-As OpenAI's Agent System is still in its early stages and may not have all the features and capabilities of LlamaIndex. However, it is a promising framework that has the potential to become a powerful tool for building agentic applications as it offers a lot of interesting features such as the multimodal capabilities and the built-in tools, guardrails and observability tools.
+As OpenAI's Agent System is still in its early stages, it may not have all the features and capabilities of LlamaIndex. However, it is a promising framework that has the potential to become a powerful tool for building agentic applications as it offers a lot of interesting features such as multimodal capabilities and built-in tools, guardrails, and observability tools.
 
 ## :checkered_flag: Conclusion
 
-As we not have dedicated a lot of time to test the OpenAI Agent System, we are not able to provide a complete comparison between the two frameworks. However, we believe that both frameworks could have been used to build our project.
+As we have not dedicated a lot of time to test the OpenAI Agent System, we are not able to provide a complete comparison between the two frameworks. However, we believe that both frameworks could have been used to build our project.
 
-We just manage to see the glimpses of the OpenAI Agent System as it have a lot of feature and tools that are really interesting and could be used to build complex applications.
+We just managed to see glimpses of the OpenAI Agent System, as it has a lot of features and tools that are really interesting and could be used to build complex applications.
 
-We deeply regret not being able to test OpenAI's solution due to tier restrictions, but are confident that it is a strong alternative from a market leader.
+We deeply regret not being able to test OpenAI's solution due to tier restrictions but are confident that it is a strong alternative from a market leader.
 
 ## :books: Resources
 

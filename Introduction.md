@@ -1,3 +1,5 @@
+# :wave: Introduction
+
 ## :bulb: General Information
 
 Llog is a research project focused on integrating large language models with customized data sources for intelligent information retrieval and processing using agentic systems. The project is developed as part of the HES-SO Valais-Wallis 63-51 Emerging Technologies course.
@@ -14,6 +16,6 @@ For detailed information about our technology choices and architecture, see the 
 
 ## :dart: Project Goals
 
-The main goal of this project is to understand the fundamentals of using LLMs and RAG approaches. To be able to do this we must be familiar with the LlamaIndex framework and the OpenAI API.
+The main goal of this project is to understand the fundamentals of using LLMs and RAG approaches. To do this, we must be familiar with the LlamaIndex framework and the OpenAI API.
 
-This project is mostly about prototyping and testing the integration of LLMs with customized data sources. The goal is to understand how to use LLMs and RAG approaches to build intelligent information retrieval, and processing systems using agent systems.
+This project is mostly about prototyping and testing the integration of LLMs with customized data sources. The goal is to understand how to use LLMs and RAG approaches to build intelligent information retrieval and processing systems using agent systems.

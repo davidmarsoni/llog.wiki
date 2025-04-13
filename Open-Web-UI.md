@@ -33,14 +33,14 @@ pip install open-webui
 python -m open_webui
 ```
 
-Alternatively, you can direclly install Open WebUI in a docker container.
-For example installing Open WebUI in a docker container can be easier to connect them directly to a Ollama local model.
+Alternatively, you can directly install Open WebUI in a Docker container.
+For example, installing Open WebUI in a Docker container can make it easier to connect it directly to Ollama local models.
 
 ```bash
 docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main
 ```
 
-To have more information about the installation of Open WebUI, you can refer to the official github page:
+To have more information about the installation of Open WebUI, you can refer to the official GitHub page:
 
 [GitHub - open-webui/open-webui](https://github.com/open-webui/open-webui)
 
@@ -58,8 +58,8 @@ At the first launch, you will be prompted to create a new account. Follow the in
 Workspaces are the main way to organize your LLMs, Knowledge Bases, and other resources. You can create multiple workspaces to separate different projects or tasks.
 2. **Choice of the model**:
 Here you can choose the model you want to use. You can choose between local models (e.g., Ollama) or remote models (e.g., OpenAI, Anthropic).
-3. **Models controls**: The Control page is where you can manage your models parameters, such as temperature, max tokens, and other settings.
-4. **Functions selection**: Functions selection allow you to choose the functions you want to use with your LLMs. You may use provided functions or create your own.
+3. **Model controls**: The Control page is where you can manage your model parameters, such as temperature, max tokens, and other settings.
+4. **Function selection**: Function selection allows you to choose the functions you want to use with your LLMs. You may use provided functions or create your own.
 
 ### :key: Add OpenAI API Key
 In order to add your OpenAI API key, you have to go to the `Admin Settings` page under `Settings` and add your OpenAI API key in the corresponding field.
@@ -85,13 +85,13 @@ To be able to add tools and functions to your workspace, you have to go to the `
 ![Tools and functions page](img/openwebui-tools-management.png)
 
 From these pages you can add, edit or delete tools and functions.
-To add a new tool or function, you can clic on the `Discover a tool` button to go to the Open WebUI tool store.
+To add a new tool or function, you can click on the `Discover a tool` button to go to the Open WebUI tool store.
 
 From there you can choose the tool you want to add to your workspace.
 
-N.B. All of the tools are entierly made by community members and are not official Open WebUI tools.
+N.B. All of the tools are entirely made by community members and are not official Open WebUI tools.
 
-N.B.2 Some of the tools can not work as the Open WebUI had some important changes in the last months and some of the tools are not updated yet.
+N.B.2 Some of the tools cannot work as the Open WebUI had some important changes in the last months and some of the tools are not updated yet.
 
 > Tips: when you install your tool, you have to enter the url of your local server by default it is `http://localhost:3000`.
 
@@ -103,13 +103,13 @@ To be able to create a new knowledge base, you have to go to the `Knowledge` pag
 
 ![Knowledge base page](img/openwebui-knowledge-base.png)
 
-When your are inside a knowledge base, you can add files to your knowledge base by clicking on the `Add file` button.
+When you are inside a knowledge base, you can add files to your knowledge base by clicking on the `Add file` button.
 
 Open WebUI will automatically parse the file and index it, ready to be queried.
 
-N.B. You cannot add all types of file, but a lot of extensions are supported.
+N.B. You cannot add all types of files, but a lot of extensions are supported.
 
-If you need to configure more in detail the knowledge base, you can click and go to the `Admin Settings` page and click on the documents page.
+If you need to configure in more detail the knowledge base, you can click and go to the `Admin Settings` page and click on the documents page.
 
 ![Documents page](img/openwebui-settings-documents-page.png)
 
@@ -117,7 +117,7 @@ For example, you can configure the chunk size or choose the embedding model you 
 
 ### :art: Customization and Adaptability
 
-Open WebUI is designed to be adaptable and customizable. You can create your own tools and functions to enhance the functionality of your LLMs. You can also customize the look of the interface, activate or deactivate some features and overall, re-configure and re-design the platform to your need.
+Open WebUI is designed to be adaptable and customizable. You can create your own tools and functions to enhance the functionality of your LLMs. You can also customize the look of the interface, activate or deactivate some features and overall, reconfigure and redesign the platform to your needs.
 
 To be able to configure the look of the interface, you can go to the `Settings` page and click on the `Interface` page.
 
@@ -125,7 +125,7 @@ To be able to configure the look of the interface, you can go to the `Settings` 
 
 To demonstrate the usage of Open WebUI, we have created a simple example of how to use Open WebUI to create a web interface for querying a PDF document.
 
-For this first example, we are using the OpenAI model `gpt-4o-mini` along side with the web search tool configured with the `Tavily search engine`. We have also activated the tool `getWeather`.
+For this first example, we are using the OpenAI model `gpt-4o-mini` alongside the web search tool configured with the `Tavily search engine`. We have also activated the tool `getWeather`.
 
 The prompt we provided is relevant, because it focuses on the web search and the weather tool.
 
@@ -133,7 +133,7 @@ Here below is the result of the query:
 
 ![Open WebUI PDF Query](img/openwebui-pdf-query.png)
 
-For our second example, we are using the Ollama model `deepseek-r1:8b` along side with a knowledge base `llog-wiki` that contain this wiki.
+For our second example, we are using the Ollama model `deepseek-r1:8b` alongside a knowledge base `llog-wiki` that contains this wiki.
 
 The prompt we provided is relevant, because it focuses on the knowledge base and the local model.
 
@@ -141,25 +141,25 @@ Here below is the result of the query:
 
 ![Open WebUI Knowledge Base Query](img/openwebui-knowledge-base-query.png)
 
-This result is a bit disapointing as this model is not as performant and the result is not really relevant. But it demonstrate the ability of Open WebUI to be able to query a local model and use a local storage.We can clearly see that the response is based on the knowledge base and not on the model, however, it seems the understanding of the knowledge base is not really good (once again likely due to the model chosen).
+This result is a bit disappointing as this model is not as performant, and the result is not really relevant. But it demonstrates the ability of Open WebUI to be able to query a local model and use local storage. We can clearly see that the response is based on the knowledge base and not on the model; however, it seems the understanding of the knowledge base is not really good (once again likely due to the model chosen).
 
 Here below is the thought process of the model. We can see that the model has started well but has then lost the meaning of the question and the context.
 ![Open WebUI Knowledge Base Query Thought Process](img/openwebui-knowledge-base-query-thought-process.png)
 
-N.B. using local model is often way slower than using remote models. But local model are free and does not have restrictions or censorship (apart from physical constraints).
+N.B. using local models is often way slower than using remote models. But local models are free and do not have restrictions or censorship (apart from physical constraints).
 
 ## :scales: Comparison with LlamaIndex
 
-Open WebUI and LlamaIndex have 2 completely different goals. Open WebUI is a web interface for LLMs, while LlamaIndex is a framework for contextualizing LLMs with data sources.
+Open WebUI and LlamaIndex have two completely different goals. Open WebUI is a web interface for LLMs, while LlamaIndex is a framework for contextualizing LLMs with data sources.
 
 However, both frameworks have some similarities and useful features.
 
 For example for simple tasks like querying a PDF or a Notion page, Open WebUI can be used to create a simple web interface to query the data. It provides a simple way to create a web interface for your LLMs and allows you to easily manage your models and workflows.
-This interface is really design to be used by everyone and not only by developers.
+This interface is really designed to be used by everyone and not only by developers.
 
-On the other hand, LlamaIndex is more focused on providing a framework for contextualizing LLMs with data sources, allowing you to build applications that can interact with different systems. It is more focused on providing a framework for building applications powered by LLMs. But it is more complexe to setup and use compared to Open WebUI.
+On the other hand, LlamaIndex is more focused on providing a framework for contextualizing LLMs with data sources, allowing you to build applications that can interact with different systems. It is more focused on providing a framework for building applications powered by LLMs. But it is more complex to set up and use compared to Open WebUI.
 
-Lastly, Open WebUI is lacking robustness on the multi-agent and the workflow implementations. It is not possible to create complex workflows with Open WebUI, while LlamaIndex provides a framework for creating workflows that can be used to build complex applications.
+Lastly, Open WebUI is lacking robustness in the multi-agent and workflow implementations. It is not possible to create complex workflows with Open WebUI, while LlamaIndex provides a framework for creating workflows that can be used to build complex applications.
 
 ## :checkered_flag: Conclusions
 
@@ -167,4 +167,4 @@ Open WebUI is a powerful and flexible web interface for LLMs that allows you to 
 
 On the other hand, LlamaIndex is a powerful framework for contextualizing LLMs with data sources, allowing you to build applications that can interact with different systems. It is more focused on providing a framework for building applications powered by LLMs.
 
-For example, during our project we have built an intergration and a caching system with the Notion API due to it slow performance. This would not have been possible with Open WebUI, as it does not provide a framework for creating workflows that can be used to build complex applications.
+For example, during our project, we have built an integration and a caching system with the Notion API due to its slow performance. This would not have been possible with Open WebUI, as it does not provide a framework for creating workflows that can be used to build complex applications.

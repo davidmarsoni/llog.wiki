@@ -30,7 +30,7 @@ The Responses API allows developers to integrate OpenAI models and built-in tool
 
 To help you get started with the Responses API, here's a simple IPYNB notebook example:
 
-[Basic example of using the Responses API](TODO)
+[Basic example of using the Responses API](https://github.com/davidmarsoni/llog/blob/main/examples/alternatives/openai/basic_implementation.ipynb)
 
 ## :toolbox: Built-in Tools
 
@@ -129,7 +129,7 @@ The Agents SDK is an open-source tool that simplifies orchestrating multi-agent 
 
 Here is an IPYNB notebook example of how to use the Agents SDK:
 
-[Simple example of using the Agents SDK](TODO)
+[Multi-agent workflow using Agents SDK](https://github.com/davidmarsoni/llog/blob/main/examples/alternatives/openai/multi_agent_workflow_implementation.ipynb)
 
 ## :telescope: Observability Tools
 

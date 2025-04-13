@@ -1,5 +1,3 @@
-# :computer: Installation
-
 To be able to start and install the project, you will have to  follow the main readme file of the project. This file will explain how to install the project and how to run it on your local machine.
 
 [https://github.com/davidmarsoni/llog](https://github.com/davidmarsoni/llog)

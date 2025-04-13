@@ -1,5 +1,3 @@
-# :wave: Introduction
-
 ## :bulb: General Information
 
 Llog is a research project focused on integrating large language models with customized data sources for intelligent information retrieval and processing using agentic systems. The project is developed as part of the HES-SO Valais-Wallis 63-51 Emerging Technologies course.

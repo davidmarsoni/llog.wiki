@@ -1,5 +1,3 @@
-# :robot: Open-AI Agent
-
 ![Open AI](img/open-ai.png)
 
 OpenAI has recently released a new set of tools to build agentic applications. This new set of tools is called the Open-AI Agent System. It is a framework that allows you to build applications that can perform tasks autonomously, using LLMs and other tools.

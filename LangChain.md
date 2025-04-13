@@ -1,5 +1,3 @@
-# :link: LangChain
-
 ![LangChain](img/langchain.png)
 
 LangChain is a framework designed to simplify the development of applications powered by LLMs. It provides tools and abstractions to streamline the integration of language models into your projects.

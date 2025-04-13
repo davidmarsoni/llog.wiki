@@ -1,5 +1,3 @@
-# :dollar: Costs
-
 Cost are an important point to consider when we are using LLM and Cloud services. In this section we will explain the cost of the different services used in the project and how to reduce them.
 
 ## :mag: Tavily

@@ -108,7 +108,9 @@ print(response.output)
 ```
 
 This example has been copied from the official OpenAI documentation as we were unable to test it on our side due to the tier limitations of this feature.
-> We need to be a Tier 3 user, which corresponds to a 100 CHF investment in OpenAI API usage.
+
+> [!IMPORTANT]
+ You need to be a Tier 3 user, which corresponds to a 100 CHF investment in OpenAI API usage.
 
 Here is the official link to the example: [Computer Use Example](https://platform.openai.com/docs/guides/tools-computer-use)
 

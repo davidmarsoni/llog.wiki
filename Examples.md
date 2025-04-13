@@ -11,6 +11,17 @@ If you don't know how to get them, you can refer to the main readme file of the 
 
 We recommend viewing the different notebooks in the order they are presented below. This will allow you to understand the different parts of our research and how they are related to each other.
 
+## Pre-setup
+
+In order to help you to run all the notebooks that require the a notion integration token you can copy the folowwing token that will allow you to run the notebooks without having to create your own token.
+
+```bash
+NOTION_INTEGRATION_TOKEN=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
+```
+
+> [!NOTE]
+> This token allows you to only read the content of the pages needed for the notebooks. It does not allow you to write or modify the content of the pages. This token is only used for testing purposes and should not be used anywhere else.
+
 ## :books: Notion Connection
 
 The first notebook is about the connection to the Notion API. This notebook will show you how to connect to the Notion API and get the content of a page. It will also show you how to use the Notion API to get the content of a page or database and how to use it with LlamaIndex.

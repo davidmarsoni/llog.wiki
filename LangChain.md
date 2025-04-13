@@ -47,7 +47,7 @@ To help you get started with LangGraph, we have created a simple example noteboo
 
 [LangGraph Example Notebook](TODO)
 
-## :scales: Comparison with LlamaIndex
+## :left_right_arrow: Comparison with LlamaIndex
 
 Both LangChain and LlamaIndex are frameworks designed to work with LLMs, and in general, have similar features. However, there are some differences between the two frameworks.
 

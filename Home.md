@@ -1,5 +1,3 @@
-# :house: Llog
-
 ![Cover page](img/cover.png)
 
 1.  <a href="#what">What is Llog?</a>

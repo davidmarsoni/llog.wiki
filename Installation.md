@@ -1,5 +1,3 @@
-# :computer: Installation
-
 To be able to start and install the project, you will need to follow the main readme file of the project. This file will explain how to install the project and how to run it on your local machine.
 
 [https://github.com/davidmarsoni/llog](https://github.com/davidmarsoni/llog)
@@ -60,3 +58,50 @@ Then you will have to create the credentials for the service account. To do this
 [Google cloud create service account](https://developers.google.com/workspace/guides/create-credentials#create_credentials_for_a_service_account)
 
 Once created, you will have to download the JSON file that contains the credentials of the service account. This file will be used to authenticate the service account when you deploy your project. You must put this file in the root of the project and rename it `credentials.json`.
+
+## :scroll: Notion integration token
+
+> [!NOTE]
+> Make sure you allready have a Notion account. If you don't have one, you can create one by going to the [Notion website](https://www.notion.so/login).
+
+To get the Notion integration token, you will need to create a new integration in your Notion account. To do this, you can follow the steps below:
+
+1. Go to the [Notion integrations page](https://www.notion.so/profile/integrations) and click on the `New integration` button.
+
+2. Give a title of the integration and select the workspace that you want to use.
+  ![Create a integration](img/notion-integration-create.png)
+
+3. Once you have created the integration, you will be able to see the integration token. You will need to copy this token and put it in the `.env` file in the root of the project.
+  ![Get Integration Token](img/notion-get-integration-token.png)
+
+## :key: OpenAI API key
+
+> [!NOTE]
+> Make sure you allready have an OpenAI account. If you don't have one, you can create one by going to the [OpenAI website](https://auth.openai.com/create-account).
+
+1. go to the folowing link to create to go to the platform page of OpenAI: [OpenAI platform](https://platform.openai.com/)
+
+2. Create a new project by clicking on the `Create project` button.
+  ![Create a project](img/openai-create-project.png)
+
+3. Give a name to the project and click on the `Create` button.
+  ![Create a project](img/openai-create-project-name.png)
+
+4. Once you have created the project, you will be able to see the project page. From there, you can click on the `Dashboard` tab then click on the `API keys` tab.
+  
+5. From there, you will be able to see the API keys that you have created. You can create a new API key by clicking on the `Create API key` button.
+  ![Create API key](img/openai-create-api-key.png)
+
+## :key: Tavily API key
+
+> [!NOTE]
+> Make sure you allready have a Tavily account. If you don't have one, you can create one by going to the [Tavily website](https://tavily.us.auth0.com/u/signup).
+
+1. Go to the home page of Tavily by clicking on the link below:
+  [Tavily home page](https://app.tavily.com/home)
+
+2. Click on the `plus` buton to create a new API key
+  ![Create Tavily API key](img/tavily-create-api-key.png)
+
+3. Once you have created the API key, you will be able to see the API key. You will need to copy this key and put it in the `.env` file in the root of the project.
+  ![Get Tavily API key](img/tavily-get-api-key.png)

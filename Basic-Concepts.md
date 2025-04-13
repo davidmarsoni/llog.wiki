@@ -1,8 +1,9 @@
-## General Information
+## :bulb: General Information
 
 This page is dedicated for the explaination of the basic concepts used in Llog. 
 
-## Contents
+## :clipboard: Contents
+
 - <a href="#LLMs">LLMs</a>
 - <a href="#Generative_AI">Generative AI</a>
 - <a href="#Agents">Agents</a>
@@ -11,7 +12,8 @@ This page is dedicated for the explaination of the basic concepts used in Llog.
 
 <a name="LLMs" />
 
-## LLMs
+## :brain: LLMs
+
 LLM stand for Large Language Model which is an AI (Artificial Intelligence) model that has been trained on big and various large datasets in order to analyze, process and generate a corresponding answer to the intent of the user.
 This response will try to mimic the behaviour of real human.
 
@@ -23,7 +25,7 @@ Neural networks learn by adjusting the weights of connections (determining their
 
 <a name="Generative_AI" />
 
-## Generative AI
+## :sparkles: Generative AI
 
 Generative AI refers to algorithms that are capable of generating new content, such as text, images, video and more.
 
@@ -41,7 +43,7 @@ If you need more information about the concept behind the project your can refer
 
 <a name="Agents" />
 
-## Agents
+## :robot: Agents
 
 An AI agent is a software system or program that takes on the role of an assistant, which performs complex tasks on behalf of a user or another system. And in the context of large language models (LLMs), traditional models have three main flaws:
 
@@ -57,13 +59,11 @@ To address these challenges, AI agents can provide the following strengths :
 
 <a name="Agentics_App" />
 
-## Agentics App
-
+## :rocket: Agentics App
 
 An Agentic App is an application powered by combining multiple AI agents, each specialized in one task, enabling dynamic problem-solving and personalized custom-made interactions to handle complex workflows more easily. 
 
-### **Examples of AI Agents in an### **Exmple:**
-s of AI Agents in an Agentic App:**
+### **Exmple:** s of AI Agents in an Agentic App:**
 
 - **Research Agent** – Fetches and summarizes up-to-date information.
 - **Coding Agent** – Writes, debugs, and optimizes code.
@@ -74,7 +74,7 @@ s of AI Agents in an Agentic App:**
 
 <a name="RAG_approach" />
 
-## RAG approach
+## :mag: RAG approach
 
 Retrieval-Augmented Generation (RAG) is an approach that solves some challenges of LLMs.
 
@@ -100,9 +100,9 @@ More information about RAG can be found with the following links :
 
 - [https://www.databricks.com/glossary/retrieval-augmented-generation-rag](https://www.databricks.com/glossary/retrieval-augmented-generation-rag)
 - [https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/](https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/)
-- [https://research.ibm.com/blog/retrieval-augmented-generation-RAG](https://research.ibm.com/blog/retrieval-augmented-generation-RAG)
+- [https://research.ibm.com/blog/retrieval-augmented-generation-RAG](https://research.ibm.com/blog/retrieval-augmented-generation-rag/)
 
-### RAG in detail
+### :microscope: RAG in detail
 
 The best way to explain you the detail of the RAG approach is by using a visual way. Here below is a schema that explain the main step of the RAG approach.
 
@@ -116,8 +116,6 @@ The best way to explain you the detail of the RAG approach is by using a visual 
 
 The query is the version of the user prompt to optimize search phrases to retrieve the relevant information.
 
-Personal sources
+#### :link: sources
 
 - [https://aws.amazon.com/what-is/retrieval-augmented-generation/](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
-
-

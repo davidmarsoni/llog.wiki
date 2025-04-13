@@ -1,6 +1,6 @@
 ![Open WebUI](img/open-webui.png)
 
-# Introduction
+# :rocket: Introduction
 
 Open WebUI is an extensible, self-hosted AI interface that adapts to your workflow, all while operating entirely offline.
 
@@ -8,7 +8,7 @@ It is designed to be a simple and efficient way to interact with LLMs, allowing 
 
 This interface is also completely open-source, meaning you can customize it to fit your needs and contribute to its development.
 
-## Features
+## :sparkles: Features
 
 Open WebUI offers a variety of features to enhance your LLM applications. For our alternative analysis, we will focus on the following features that are the most relevant for our use case:
 
@@ -17,7 +17,7 @@ Open WebUI offers a variety of features to enhance your LLM applications. For ou
 - Workspace management
 - Customization and Adaptability
 
-## Installation
+## :computer: Installation
 
 Open WebUI can be installed using pip. To install it, run the following command:
 
@@ -44,9 +44,9 @@ To have more information about the installation of Open WebUI, you can refer to 
 
 [GitHub - open-webui/open-webui](https://github.com/open-webui/open-webui)
 
-## Usage
+## :gear: Usage
 
-### First Steps
+### :footprints: First Steps
 
 After installing Open WebUI, you can start using it by opening your web browser and navigating to `http://localhost:3000`.
 
@@ -61,7 +61,7 @@ Here you can choose the model you want to use. You can choose between local mode
 3. **Models controls**: The Control page is where you can manage your models parameters, such as temperature, max tokens, and other settings.
 4. **Functions selection**: Functions selection allow you to choose the functions you want to use with your LLMs. You may use provided functions or create your own.
 
-### Add OpenIA API Key
+### :key: Add OpenAI API Key
 In order to add your OpenAI API key, you have to go to the `Admin Settings` page under `Settings` and add your OpenAI API key in the corresponding field.
 
 First click on your account name on the bottom left corner of the page, then click on the `Settings` button.
@@ -76,7 +76,7 @@ Then click on the OpenAI API key field and add your OpenAI API key.
 
 ![Add OpenAI API key](img/openwebui-add-openai-key.png)
 
-### Tools and Functions
+### :toolbox: Tools and Functions
 
 Tools and functions are the main way to enhance the capabilities of your models.
 
@@ -95,7 +95,7 @@ N.B.2 Some of the tools can not work as the Open WebUI had some important change
 
 > Tips: when you install your tool, you have to enter the url of your local server by default it is `http://localhost:3000`.
 
-### Workspace management and usage
+### :briefcase: Workspace management and usage
 
 With Open WebUI, you can create and manage multiple knowledge bases. This allows you to organize your files to be able to query them easily in the future.
 
@@ -115,13 +115,13 @@ If you need to configure more in detail the knowledge base, you can click and go
 
 For example, you can configure the chunk size or choose the embedding model you want to use.
 
-### Customization and Adaptability
+### :art: Customization and Adaptability
 
 Open WebUI is designed to be adaptable and customizable. You can create your own tools and functions to enhance the functionality of your LLMs. You can also customize the look of the interface, activate or deactivate some features and overall, re-configure and re-design the platform to your need.
 
 To be able to configure the look of the interface, you can go to the `Settings` page and click on the `Interface` page.
 
-### Actual usage of Open WebUI
+### :eyes: Actual usage of Open WebUI
 
 To demonstrate the usage of Open WebUI, we have created a simple example of how to use Open WebUI to create a web interface for querying a PDF document.
 
@@ -148,7 +148,7 @@ Here below is the thought process of the model. We can see that the model has st
 
 N.B. using local model is often way slower than using remote models. But local model are free and does not have restrictions or censorship (apart from physical constraints).
 
-## Comparison with LlamaIndex
+## :scales: Comparison with LlamaIndex
 
 Open WebUI and LlamaIndex have 2 completely different goals. Open WebUI is a web interface for LLMs, while LlamaIndex is a framework for contextualizing LLMs with data sources.
 
@@ -161,7 +161,7 @@ On the other hand, LlamaIndex is more focused on providing a framework for conte
 
 Lastly, Open WebUI is lacking robustness on the multi-agent and the workflow implementations. It is not possible to create complex workflows with Open WebUI, while LlamaIndex provides a framework for creating workflows that can be used to build complex applications.
 
-## Conclusions
+## :checkered_flag: Conclusions
 
 Open WebUI is a powerful and flexible web interface for LLMs that allows you to easily create and manage your own AI models and workflows. It is designed to be simple and efficient, making it a great choice for anyone looking to get started with LLMs.
 

@@ -1,6 +1,8 @@
+# :dollar: Costs
+
 Cost are an important point to consider when we are using LLM and Cloud services. In this section we will explain the cost of the different services used in the project and how to reduce them.
 
-## Tavily
+## :mag: Tavily
 
 Tavily is a web search engine that allows you to search the web for information. It is used in our project to provide a web search tool for our agents.
 
@@ -8,7 +10,7 @@ The cost of the Tavily API is free for the first 1000 requests per month. After 
 
 If you want to have more information about the Tavily API pricing, you can check the official documentation [here](https://tavily.com/#pricing).
 
-## OpenAI API
+## :robot: OpenAI API
 
 The OpenAI API is mostly a paid servie. The actual free tier is so limited that it is not possible to use it for a real project. 
 
@@ -33,7 +35,7 @@ Here below is the screenshot taken on the 12th of April 2025 of the OpenAI API p
 
 To have the current pricing of the OpenAI API you can check the official documentation [here](http://platform.openai.com/docs/models/text-embedding-ada-002).
 
-## Google Cloud Storage
+## :cloud: Google Cloud Storage
 
 Google Cloud Storage which is the one of the google solution to stores files is a paid service. The cost of the service depends on the amount of data stored and the number of requests made to the service.
 
@@ -43,7 +45,7 @@ Moreover the cost of the google cloud storage is very low for small amount of da
 
 To have the current detailed pricing of the Google Cloud Storage you can check the official pricing page [here](https://cloud.google.com/storage/pricing#europe).
 
-## Google Cloud Run
+## :rocket: Google Cloud Run
 
 Google Cloud Run is a serverless container service that allows you to run your docker containers on the cloud. The cost of this service is based on multiple factors such as the number of requests, the amount of CPU and memory used, and the duration of the requests. A free tier is available for the first 2 million requests per month, first 180,000 vCPU-seconds, and first 360,000 GB-seconds of memory. To be able to use this free tier you need to create your app run inside the region  us-central1 this free tier isn't available in the other regions.
 
@@ -55,11 +57,11 @@ If you want a estimation of the cost of the Google Cloud Run you can use the [Go
 
 ![Google cloud run calculator](img/google-cloud-run-calculator.png)
 
-## Artefact registry
+## :package: Artefact registry
 
 Google Cloud Artefact registry is a service that store the build of the docker images. This service use the same pricing as the Google Cloud Storage. The cost of this service is based on the amount of data stored and the number of requests made to the service. As build of the project are more bigger than the files stored in the Google Cloud Storage bucket, the cost of this service is a bit higher than the Google Cloud Storage. Also we were not aware at first that app registery save indefinitely the docker images unless you delete them. So we have setup rules to delete the builds after 24 hours. This is a good practice to avoid having too much data stored in the artefact registry to avoid having too much cost.
 
-## Notion API
+## :memo: Notion API
 
 The notion API is free to use. However, it has enormous limitations. The main limitation is the number of characters that can be return each second.
 
@@ -67,6 +69,6 @@ For example when you want to get the content of a page of say 5000 characters, t
 
 To have a detailed view of the limitation of the Notion API you can check the official documentation [here](https://developers.notion.com/reference/request-limits).
 
-## Overall cost
+## :moneybag: Overall cost
 
 The overall cost of the project is managable and it is not too expensive. The 2 most expensive services are the OpenAI API and the App registry. The other services are very cheap and the free tier is enough to cover the cost of the project. The overall cost of the project is less than 1 dollar per month if we not deploy the app. If we deploy the app the cost will be around 5-10 dollars per month depending on the usage of the app.

@@ -1,10 +1,10 @@
-# LangChain
+# :link: LangChain
 
 ![LangChain](img/langchain.png)
 
 LangChain is a framework designed to simplify the development of applications powered by LLMs. It provides tools and abstractions to streamline the integration of language models into your projects.
 
-## Features
+## :sparkles: Features
 
 LangChain offers a variety of features to enhance your LLM applications.
 For our alternative analysis, we will focus on the following features that are the most relevant for our use case:
@@ -15,7 +15,7 @@ For our alternative analysis, we will focus on the following features that are t
 - **LangChain** : Provides a framework for building applications powered by LLMs.
 - **LangGraph** : A tool for building agents that can interact with various APIs and data sources.
 
-## Architecture of the libraries
+## :building_construction: Architecture of the libraries
 
 - **langchain-core**: Base abstractions for chat models and other components.
 - **Integration packages** (e.g. `langchain-openai`, `langchain-anthropic`, etc.): Important integrations have been split into lightweight packages that are co-maintained by the LangChain team and the integration developers.
@@ -23,11 +23,11 @@ For our alternative analysis, we will focus on the following features that are t
 - **langchain-community**: Third-party integrations that are community maintained.
 - **langgraph**: Orchestration framework for combining LangChain components into production-ready applications with persistence, streaming, and other key features.
 
-## Integration
+## :link: Integration
 
 LangChain integrates with various LLMs, including OpenAI, Claude, Google, Meta and more. It also supports various data sources and APIs, allowing you to build applications that can interact with different systems.
 
-## LangChain
+## :chains: LangChain
 
 To have a better understanding of the LangChain framework, you can click on the following link that will show you a ipynb notebook with a simple example on how to use LangChain to create a conversational agent.
 
@@ -41,7 +41,7 @@ Langchain provide also a rudimentary way to create multi-agent applications. The
 
 [LangChain Multi-Agent Example Notebook](TODO)
 
-## LangGraph
+## :bar_chart: LangGraph
 
 LangGraph is a tool for building agents that can interact with various APIs and data sources. It provides a framework for creating agents that can perform tasks autonomously, making it easier to build complex applications.
 
@@ -49,7 +49,7 @@ To help you get started with LangGraph, we have created a simple example noteboo
 
 [LangGraph Example Notebook](TODO)
 
-## Comparison with LlamaIndex
+## :scales: Comparison with LlamaIndex
 
 Both LangChain and LlamaIndex are frameworks designed to work with LLMs, and in general have similar features. However, there are some differences between the two frameworks.
 
@@ -65,7 +65,7 @@ To have a deeper understanding of the differences between the two frameworks, yo
 - [LlamaIndex vs LangChain: What's the difference? - IBM](https://www.ibm.com/think/topics/llamaindex-vs-langchain)
 - [Choosing Between LlamaIndex and LangChain - DigitalOcean](https://www.digitalocean.com/community/tutorials/llamaindex-vs-langchain-for-deep-learning)
 
-## Conclusion
+## :checkered_flag: Conclusion
 
 LangChain is a powerful framework for building applications powered by LLMs. However for our project, LlamaIndex is a better fit as it is more powerful for indexing and querying data, while LangChain is better at building applications.
 
@@ -73,7 +73,7 @@ Our main goal is really to provide a application that can interact with differen
 
 While LangChain would have been a possible alternative, its relative weakness in indexing and querying is noticeable.
 
-## Going even further
+## :rocket: Going even further
 
 As all LLMs, LangChain can be used on it's own, but you can add other frameworks to make your workflows even more performant to complete complex tasks.
 
@@ -83,8 +83,7 @@ The official LangChain documentation proposes the following for their environmen
 - [LangGraph Platform](https://langchain-ai.github.io/langgraph/concepts/#langgraph-platform) - Deploys and scale agents
 - [LangGraph Studio](https://langchain-ai.github.io/langgraph/concepts/langgraph_studio/)-  Adds visualization to your coding for a better development experience.
 
-
-## Resources
+## :books: Resources
 
 - [Official Documentation](https://python.langchain.com/api_reference/)
 

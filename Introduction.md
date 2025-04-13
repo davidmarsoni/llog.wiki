@@ -1,8 +1,10 @@
-## General Information
+# :wave: Introduction
+
+## :bulb: General Information
 
 Llog is a research project focused on integrating large language models with customized data sources for intelligent information retrieval and processing using agentic systems. The project is developed as part of the HES-SO Valais-Wallis 63-51 Emerging Technologies course.
 
-## Technology Stack
+## :computer: Technology Stack
 
 - **Web framework**: Flask
 - **Query framework**: LlamaIndex, Tavily
@@ -12,7 +14,7 @@ Llog is a research project focused on integrating large language models with cus
 
 For detailed information about our technology choices and architecture, see the [Technical Architecture](https://github.com/davidmarsoni/Llog/wiki/Technical-Architecture) page.
 
-## Project Goals
+## :dart: Project Goals
 
 The main goal of this project is to understand the fundamentals of using LLMs and RAG approaches. To be able to do this we must be familiar with the LlamaIndex framework and the OpenAI API.
 

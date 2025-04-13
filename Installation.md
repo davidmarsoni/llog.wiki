@@ -1,12 +1,14 @@
+# :computer: Installation
+
 To be able to start and install the project, you will have to  follow the main readme file of the project. This file will explain how to install the project and how to run it on your local machine.
 
 [https://github.com/davidmarsoni/llog](https://github.com/davidmarsoni/llog)
 
-## Setup of the cloud part
+## :cloud: Setup of the cloud part
 
 The folowing section is a futher explanation of the setup of the cloud part of the project. This part is going more deeply into the step neededt to setup the google cloud part of the project.
 
-### Create a google cloud storage bucket
+### :bucket: Create a google cloud storage bucket
 
 To be able to have a working project you will need to setup a google cloud storage bucket. This bucket will be used to store the files that you will upload to the project.
 
@@ -28,7 +30,7 @@ To do this you will have to follow the steps below:
 
     ![Google cloud bucket view](img/google-cloud-bucket-view.png)
 
-## create a service account
+## :key: create a service account
 
 To be able to use the google cloud bucket when you will deploy your project you need to setup a service account that will be used to access the bucket. To do this you will have to follow the steps below:
 

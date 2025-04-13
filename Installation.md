@@ -28,7 +28,7 @@ To do this, you will have to follow the steps below:
 
     ![Google cloud bucket view](img/google-cloud-bucket-view.png)
 
-## :key: create a service account
+### :key: create a service account
 
 To be able to use the Google Cloud bucket when you deploy your project, you need to set up a service account that will be used to access the bucket. To do this, you will have to follow the steps below:
 

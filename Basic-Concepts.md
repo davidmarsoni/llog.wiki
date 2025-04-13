@@ -29,7 +29,7 @@ Neural networks learn by adjusting the weights of connections (determining their
 
 Generative AI refers to algorithms that are capable of generating new content, such as text, images, video, and more.
 
-LLMs are increasingly multimodal, which allows the user to upload an image and receive responses in different formats. E.g., if a user uploads an image about a specific schema, the LLM will be able to understand and respond to the user.
+LLMs are increasingly multimodal, which allows the user to upload an image and receive responses in different formats. e.g., if a user uploads an image about a specific schema, the LLM will be able to understand and respond to the user.
 
 In the context of **LlamaIndex**, generative AI plays a crucial role in the final step of the process.
 
@@ -47,21 +47,21 @@ If you need more information about the concept behind the project, you can refer
 
 An AI agent is a software system or program that takes on the role of an assistant, which performs complex tasks on behalf of a user or another system. In the context of large language models (LLMs), traditional models have three main flaws:
 
-1.  **Simple reasoning:** They are limited in their reasoning by the data they are trained with, and they struggle with complex programs due to their rigid workflows.
+1.  **Simple reasoning:** They are limited in their reasoning by the data they are trained with, and they struggle with complex queries due to their rigid workflows.
 2.  **Out of touch:** As time passes, their knowledge grows more and more outdated if it’s not manually retrained.
-3.  **No memory:** They do not keep instances of past interactions with their users to learn from them.
+3.  **Limited Customization:** They are limited in the role and behavior they take in regard to queries they are provided.
 
 To address these challenges, AI agents can provide the following strengths:
 
 1.  **Extended reasoning:** Agents act as another layer of intelligence on top of standard LLM prompts, an additional step in which they break down problems before tackling them, retrieve external data, and dynamically adjust the following workflow and approach based on context. This allows LLMs to go beyond static training data and engage in more complex queries.
 2.  **Keeping knowledge up to date:** By integrating with external data sources, APIs, and real-time information retrieval systems, agents let LLMs access fresh knowledge and stay relevant even after their initial training.
-3.  **Memory and adaptation:** Some agents can maintain a history of user interactions, allowing them to learn and tailor responses over time, improving personalization and efficiency of the LLM model.
+3.  **Memory and adaptation:** Some agents can be designated with specific roles, allowing them to provide more accurate responses.
 
 <a name="Agentics_App" />
 
 ## :rocket: Agentics App
 
-An Agentic App is an application powered by combining multiple AI agents, each specialized in one task, enabling dynamic problem-solving and personalized custom-made interactions to handle complex workflows more easily.
+An Agentic App is an application powered by combining multiple AI agents, each specialized in one task, enabling dynamic problem-solving and personalized customized interactions to handle complex workflows more easily.
 
 ### **Examples of AI Agents in an Agentic App:**
 
@@ -80,23 +80,25 @@ Retrieval-Augmented Generation (RAG) is an approach that solves some of the chal
 
 The first main problem of LLMs is that they don’t know the user's data. Most LLMs are trained on a large variety of public data, so the resulting model can respond to many tasks or questions. Once a model is trained, many LLMs remain static as they don’t have the ability to access new data beyond their training data. This can result in LLMs giving outdated information or hallucinating when asked questions about data they have not been trained on.
 
-Another problem that LLMs have is that, most of the time, they give irrelevant results in specific domains. To be able to give relevant answers, the model needs to understand the specific domain or organization by providing it with company-related or subject-related data. For example, a company may need a chatbot that can answer specific healthcare questions. The resulting problem is how the model can retain this information without retraining it each time.
+Another problem that LLMs face is that, most of the time, they give irrelevant results in specific domains. To be able to give relevant answers, the model needs to understand the specific domain or organization by providing it with company-related or subject-related data. For example, a company may need a chatbot that can answer specific healthcare questions. The resulting problem is how the model can retain this information without retraining it each time.
 
 The common solution to these problems is to provide the custom data for the question as part of the AI's prompt. This is called Retrieval-Augmented Generation (RAG), as you retrieve data from your own sources to augment the capabilities of the LLMs.
 
 The main benefits of using RAG are the following:
 
-- Reduced hallucinations.
+- Reduced hallucinations
 
-RAG allows for controlled information which is finely tuned between retrieved content and generated content to maintain the best coherence and avoid hallucinations.
+RAG allows for controlled information retrieval, which is finely tuned with generated content to maintain the best coherence and avoid hallucination. Hallucinations can be especially problematic in sensitive domains such as healthcare or law, where incorrect information can have serious consequences.
 
 - Up-to-date results
 
 The RAG approach relies on an external knowledge base to retrieve relevant information for the user. These bases can be updated all the time rather than being limited to the specific training the LLM has received. This allows the response to no longer be limited to the model's current knowledge.
 
-- Better context relevance: As we can rely on external specific resources to enhance our context, it reduces the LLM's lack of context.
+- Better context relevance
 
-More information about RAG can be found with the following links :
+As we can rely on external specific resources to enhance our context, it reduces the LLM's lack of context.
+
+More information about RAG can be found with the following links:
 
 - [https://www.databricks.com/glossary/retrieval-augmented-generation-rag](https://www.databricks.com/glossary/retrieval-augmented-generation-rag)
 - [https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/](https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/02/13/5-key-features-and-benefits-of-retrieval-augmented-generation-rag/)

@@ -17,6 +17,7 @@ This list is exhaustive, but will focus on the key functionalities and usage of 
 To be able to use our WebUI, Flask provides access to page through the API. Here's the following pages on the website:
 
 - `/` The welcome page of the website
+- `/about` The about page of the website
 - `/files/add` Page to add RAG content to the site's knowledge base
 - `/files/view` Page to see the content uploaded, refresh the cache, delete files and change metadata
 - `/chatbot/chat` The chatbot page where you can ask questions to the LLM and get answers

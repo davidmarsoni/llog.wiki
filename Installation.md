@@ -12,13 +12,13 @@ To be able to have a working project, you will need to set up a Google Cloud Sto
 
 To do this, you will have to follow the steps below:
 
-1.  First, you need to select the Google project that you want to use. You can do this by going to the [Google Cloud Console](https://console.cloud.google.com/). Then you can click on the project name and choose the project that you want to use.
+1. First, you need to select the Google project that you want to use. You can do this by going to the [Google Cloud Console](https://console.cloud.google.com/). Then you can click on the project name and choose the project that you want to use.
 
     ![Google cloud choose project](img/google-cloud-choose-project.png)
 
     If you don't have a project you can create one by clicking on the `New project` button and follow the steps to create a new project.
 
-2.  Once you have selected your project, you need to search for Cloud Storage in the search bar, then click on `create bucket`.
+2. Once you have selected your project, you need to search for Cloud Storage in the search bar, then click on `create bucket`.
 
     ![Google cloud create bucket](img/google-cloud-create-bucket.png)
 
@@ -32,7 +32,7 @@ To do this, you will have to follow the steps below:
 
 To be able to use the Google Cloud bucket when you deploy your project, you need to set up a service account that will be used to access the bucket. To do this, you will have to follow the steps below:
 
-1.  Create your service account by running the command below in your terminal.
+1. Create your service account by running the command below in your terminal.
 
 ```bash
 # Grant Storage Object Admin role (for managing objects in buckets)
@@ -51,6 +51,7 @@ gcloud iam service-accounts add-iam-policy-binding \
   --member="user:your-email" \
   --role="roles/iam.serviceAccountUser"
 ```
+
 N.B: you will need to have the Google Cloud SDK installed on your machine to be able to run the command above.
 
 Then you will have to create the credentials for the service account. To do this, you can follow the steps in the link below:
@@ -73,8 +74,16 @@ To get the Notion integration token, you will need to create a new integration i
     ![Create a integration](img/notion-integration-create.png)
 
 3. Once you have created the integration, you will be able to see the integration token. You will need to copy this token and put it in the `.env` file in the root of the project.
-4. 
+
     ![Get Integration Token](img/notion-get-integration-token.png)
+
+4. To be able to access to the Notion pages and databases, you will need to share the pages and databases with the integration. To do this, you can follow the steps below:
+
+    1. Go to the page or database that you want to share with the integration.
+    2. Click on the 3 dots on the top right corner of the page and select `Connection`.
+    3. Select the integration that you want to give access to the page or database.
+
+        ![Notion add integration](img/notion-add-intergration.png)
 
 ## :key: OpenAI API key
 
@@ -84,18 +93,18 @@ To get the Notion integration token, you will need to create a new integration i
 1. go to the folowing link to create to go to the platform page of OpenAI: [OpenAI platform](https://platform.openai.com/)
 
 2. Create a new project by clicking on the `Create project` button.
-   
+
     ![Create a project](img/openai-create-project.png)
 
-1. Give a name to the project and click on the `Create` button.
+3. Give a name to the project and click on the `Create` button.
   
     ![Create a project](img/openai-create-project-name.png)
 
-2. Once you have created the project, you will be able to see the project page. From there, you can click on the `Dashboard` tab then click on the `API keys` tab.
+4. Once you have created the project, you will be able to see the project page. From there, you can click on the `Dashboard` tab then click on the `API keys` tab.
   
-3. From there, you will be able to see the API keys that you have created. You can create a new API key by clicking on the `Create API key` button.
-   
-    ![Create API key](img/openai-create-api-key.png)
+5. From there, you will be able to see the API keys that you have created. You can create a new API key by clicking on the `Create API key` button.
+
+     ![Create API key](img/openai-create-api-key.png)
 
 ## :key: Tavily API key
 

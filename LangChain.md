@@ -27,17 +27,13 @@ LangChain integrates with various LLMs, including OpenAI, Claude, Google, Meta a
 
 ## :chains: LangChain
 
-To have a better understanding of the LangChain framework, you can click on the following link that will show you an IPYNB notebook with a simple example on how to use LangChain to create a conversational agent.
+LangChain provides tools to create simple agents that can be used to perform specific tasks. The following notebook will show you how to create a simple agent using LangChain.
 
-[LangChain Example Notebook](TODO)
-
-LangChain also provides tools to create simple agents that can be used to perform specific tasks. The following notebook will show you how to create a simple agent using LangChain.
-
-[LangChain Agent Example Notebook](TODO)
+[LangChain Agent Example Notebook](https://github.com/davidmarsoni/llog/blob/main/examples/alternatives/langchain/langchain_agent.ipynb)
 
 LangChain also provides a rudimentary way to create multi-agent applications. The following notebook will show you how to create a simple multi-agent application using LangChain.
 
-[LangChain Multi-Agent Example Notebook](TODO)
+[LangChain Multi-Agent Example Notebook](https://github.com/davidmarsoni/llog/blob/main/examples/alternatives/langchain/langchain_multiagent.ipynb)
 
 ## :bar_chart: LangGraph
 
@@ -45,7 +41,7 @@ LangGraph is a tool for building agents that can interact with various APIs and 
 
 To help you get started with LangGraph, we have created a simple example notebook that demonstrates how to build an agentic application using LangGraph. This notebook will guide you through the process of creating a simple multi-agent application that can perform tasks autonomously.
 
-[LangGraph Example Notebook](TODO)
+[LangGraph Example Notebook](https://github.com/davidmarsoni/llog/blob/main/examples/alternatives/langchain/langgraph_agent.ipynb)
 
 ## :left_right_arrow: Comparison with LlamaIndex
 

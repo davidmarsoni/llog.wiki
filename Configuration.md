@@ -75,8 +75,10 @@ The workflow system is composed of 3 agents and 4 steps. The workflow system is 
 - **Setup**: This step is used to set up the agents and the variables that will be used in the workflow system.
 - **Query**: This step will use the query agent to get the related information from the data source. The query agent will use the tools that are available to it to get the information. Then it will pass the review step to check if the information is correct or not.
 - **Review**: This step will use the review agent to check if the information is correct or not. The review agent will use the tools that are available to it to check if the information is correct or not. Then it will pass the write step to generate the final answer for the user or direcly return the answer to the user.
+  
     > [!NOTE]
     > The review step can only call a write step 2 times. This is to avoid having too many write steps in the workflow system and infinite loops.
+
 - **Write**: This step will use the write agent to generate the final answer for the user. The write agent will write the final answer for the user. The write agent will use the tools that are available to it to generate a new answer that will be sent to the review step.
 
 Now that we have explained the workflow system, we will explain the different agents that are used in the workflow system.

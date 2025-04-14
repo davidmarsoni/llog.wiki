@@ -6,11 +6,10 @@ This list is exhaustive, but will focus on the key functionalities and usage of 
 
 ## :clipboard: Table of Contents
 
-- [Main API](#main-api)
-- [Chatbot API](Chatbot-API.md)
-- [File API](File-API.md)
-- [Metadata API](Metadata-API.md)
-- [Folder API](Folder-API.md)
+- [Chatbot API](https://github.com/davidmarsoni/Llog/wiki/Chatbot-API)
+- [File API](https://github.com/davidmarsoni/Llog/wiki/File-API)
+- [Metadata API](https://github.com/davidmarsoni/Llog/wiki/Metadata-API)
+- [Folder API](https://github.com/davidmarsoni/Llog/wiki/Folder-API)
 
 ---
 
@@ -23,7 +22,8 @@ To be able to use our WebUI, Flask provides access to page through the API. Here
 - `/chatbot/chat` The chatbot page where you can ask questions to the LLM and get answers
 
 > [!NOTE]
-> It is also important to note that all our page do not keep the cache with the following code:
+> It is also important to note that all our page do not keep the cache with the following code.
+> In this case, the `response` is what will be sent to the client's browser.
 ```python
 def add_cache_headers(response):
     """Add cache control headers to response"""
@@ -32,4 +32,3 @@ def add_cache_headers(response):
     response.headers['Expires'] = '0'
     return response
 ```
-> In this case, the `response` is what will be sent to the client's browser.

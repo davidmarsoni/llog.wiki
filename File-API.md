@@ -1,3 +1,5 @@
+[<kbd> <br> Go back to the API Main page <br> </kbd>](https://github.com/davidmarsoni/Llog/wiki/Main-API)
+
 This page documents the File Management APIs, which handle both adding new content to the system and viewing/managing existing content.
 
 ## :page_facing_up: File Management - File Addition APIs
@@ -186,3 +188,5 @@ QUERY: GET /files/view/check-content-loading
 RETURN: JSON response:
 - is_loading: Boolean indicating if the cache is currently being loaded/refreshed.
 ```
+
+[<kbd> <br> Go back to the API Main page <br> <br> </kbd>](https://github.com/davidmarsoni/Llog/wiki/Main-API)

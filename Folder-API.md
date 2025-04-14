@@ -1,3 +1,5 @@
+[<kbd> <br> Go back to the API Main page <br> </kbd>](https://github.com/davidmarsoni/Llog/wiki/Main-API)
+
 ## :file_folder: File Management - Folder Management APIs
 APIs specifically for creating, renaming, deleting, and listing folders used to organize cached items.
 
@@ -75,3 +77,5 @@ RETURN: JSON response:
 - message: Success message.
 - error: (Optional) Error message if refresh failed.
 ```
+
+[<kbd> <br> Go back to the API Main page <br> <br> </kbd>](https://github.com/davidmarsoni/Llog/wiki/Main-API)

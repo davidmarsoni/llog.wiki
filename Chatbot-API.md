@@ -1,3 +1,5 @@
+[<kbd> <br> Go back to the API Main page <br> </kbd>](https://github.com/davidmarsoni/Llog/wiki/Main-API)
+
 ## :robot: Chatbot API
 The Chatbot's APIs are the main gateway to interact with the LLMs, querying them with the knowledge base and configuration.
 
@@ -84,3 +86,5 @@ RETURN:
 - ai_only: a boolean to prevent re-rendering of the user message
 - response_element_id: the id of the response element to be updated
 ```
+
+[<kbd> <br> Go back to the API Main page <br> <br> </kbd>](https://github.com/davidmarsoni/Llog/wiki/Main-API)

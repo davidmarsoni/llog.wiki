@@ -21,7 +21,7 @@
 
 ## API Reference
 
-* [Core API](https://github.com/davidmarsoni/Llog/wiki/Core-API)
+* [API documentation](https://github.com/davidmarsoni/Llog/wiki/Main-API)
 
 ## Alternatives
 

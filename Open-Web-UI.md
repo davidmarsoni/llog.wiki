@@ -155,7 +155,7 @@ Here below is the thought process of the model. We can see that the model has st
 > [!NOTE]
 > Using local models is often way slower than using remote models. But local models are free and do not have restrictions or censorship (apart from physical constraints).
 
-## :scales: Comparison with LlamaIndex
+## :left_right_arrow: Comparison with LlamaIndex
 
 Open WebUI and LlamaIndex have two completely different goals. Open WebUI is a web interface for LLMs, while LlamaIndex is a framework for contextualizing LLMs with data sources.
 

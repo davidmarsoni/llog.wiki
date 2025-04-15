@@ -28,7 +28,7 @@ To do this, you will have to follow the steps below:
 
     ![Google cloud bucket view](img/google-cloud-bucket-view.png)
 
-### :key: create a service account
+### :key: Create a service account
 
 To be able to use the Google Cloud bucket when you deploy your project, you need to set up a service account that will be used to access the bucket. To do this, you will have to follow the steps below:
 
@@ -112,7 +112,7 @@ To get the Notion integration token, you will need to create a new integration i
 > Make sure you already have a Tavily account. If you don't have one, you can create one by going to the [Tavily website](https://tavily.com/).
 
 1. Go to the home page of Tavily by clicking on the link below :
-   [Tavily home page](https://app.tavily.com/home)
+   [Tavily homepage](https://app.tavily.com/home)
 
 2. Click on the `plus` button to create a new API key
 

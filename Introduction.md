@@ -2,7 +2,7 @@
 
 Llog is a research project focused on integrating large language models with customized data sources for intelligent information retrieval and processing using agentic systems. The project is developed as part of the HES-SO Valais-Wallis 63-51 Emerging Technologies course.
 
-## Official sentence of the theme
+## :bookmark: Official sentence of the theme
 
 **Llamaindex: building context augmented AI assistants**, is a flexible framework for building agentic generative AI applications that allow large language models to work with data in any format. (LLMs, agents, agentic Apps, RAG, generative AI) [CAJ]
 

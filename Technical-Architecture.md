@@ -77,3 +77,4 @@ The agents part is composed of three agents:
   - **instruction checker**: allows the agent to check if the generated answer matches the instruction of the question. For example, if the question is to write code, the agent will check if the generated answer is code or not. Or if the user asks to respond in a specific language, the agent will check if the generated answer is in the right language.
   - **word counter**: allows the agent to check if the number of words generated matches the user's request. For example, if the user asks to generate a text of 100 words, the agent will check if the generated answer is 100 words or not.
 - the write agent, which has no tools but has a custom prompt that it has to follow to generate the answer. This agent is used to generate the final answer for the user.
+

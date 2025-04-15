@@ -57,9 +57,12 @@ In the view page of the cached content, you can create folders to organize your 
 
 1. **Add Folder**: Create a new folder inside the current folder.
 2. **Rename Folder**: Rename the current folder.
+
    >[!NOTE]
    > The name of the folder will be updated for all the entries that are in the folder.
+
 3. **Delete Folder**: Delete the current folder. This will delete all the files inside the folder. You can also delete the folder from the home page.
+
     >[!WARNING]
     > Deleting a folder will move all the files inside the folder to the root folder. This will not delete the files inside the folder.
 
@@ -74,8 +77,8 @@ This page allows you to see the metadata of the file that you have uploaded or c
 3. **Basic Metadata**: This is the basic metadata of the file that you have uploaded or cached. This contains the type of the file, the creation date, or some useful information about the file.
 4. **Advanced Metadata**: This is the advanced metadata of the file that you have uploaded or cached. This includes the Theme, Topics and other information about the file.
 
->[!NOTE]
-> All the advanced metadata are optional. You can leave them empty if you don't want to use them. The AI Assistant will still be able to use the file that you have uploaded or cached without the advanced metadata. It's just a help to make the AI Assistant more efficient and to help it understand the file that you have uploaded or cached.
+    >[!NOTE]
+    > All the advanced metadata are optional. You can leave them empty if you don't want to use them. The AI Assistant will still be able to use the file that you have uploaded or cached without the advanced metadata. It's just a help to make the AI Assistant more efficient and to help it understand the file that you have uploaded or cached.
 
 ## :robot: AI Assistant
 
@@ -85,6 +88,7 @@ This page allows you to see the metadata of the file that you have uploaded or c
 2. **Max Tokens**: The maximum number of tokens that the AI Assistant will use to generate the answer. The higher the number of tokens, the more detailed the answer will be and the longer the chatbot could take to respond.
 3. **Use RAG**: Use the RAG (Retrieval Augmented Generation) to generate the answer. This will use the files that you have uploaded or cached to generate the answer. If you don't want to use the RAG, you can just uncheck the box and the AI Assistant will not use the files that you have uploaded or cached to generate the answer.
 4. **Choice of the Assistant Type**: Choose the type of the AI Assistant that you want to use. You can choose between the Standard Chat and the All Agents.
+
     > [!IMPORTANT]
     > The All agent is like a deep research assistant. It will use multiple agents to generate the answer. This will take more time to generate the answer but it will be more precise and more detailed. This mode can also search information in the web to generate the answer.
 

@@ -140,15 +140,13 @@ The OpenAI Agent System includes integrated observability tools to help develope
 - **Monitor for issues**: Track potential problems in agent operations
 - **Analyze decision-making**: Gain insights into how agents reach conclusions and take actions
 
-## :scales: Comparison with LlamaIndex
+## :left_right_arrow: Comparison with LlamaIndex
 
 OpenAI's Agent System and LlamaIndex are both powerful frameworks for building agentic applications. However, they have different focuses and strengths.
 
 OpenAI's Agent System is more focused on providing a comprehensive set of built-in tools and features for building agents, while LlamaIndex is more focused on providing a framework for contextualizing LLMs with data sources.
 
 As OpenAI's Agent System is still in its early stages, it may not have all the features and capabilities of LlamaIndex. However, it is a promising framework that has the potential to become a powerful tool for building agentic applications as it offers a lot of interesting features such as multimodal capabilities and built-in tools, guardrails, and observability tools.
-
-OpenAI's
 
 ## :checkered_flag: Conclusion
 

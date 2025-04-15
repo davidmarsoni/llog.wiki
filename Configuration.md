@@ -58,12 +58,12 @@ We also have set up a second caching system to display the list of files retriev
 
 All the cached files are stored in a Google Cloud bucket. The files are stored inside a `cache` folder located at the root of the Google Cloud bucket. For each file we cache, we create at least 3 files:
 
+> [!NOTE]
+> For bigger PDF files, we have decided to split the file into batches for the raw data. This allows us to avoid having too much data in memory. The other parts are similar to the Notion caching system.
+
 - **the data file**: This file contains the content of the file.
 - **the metadata file**: This file contains the metadata of the file. This file contains some information about the file itself or the virtual folder structure.
 - **the index file**: This file contains the indexes of the file. This allows us to avoid having to generate the indexes each time we want to query the file. This file is generated using the LlamaIndex library.
-
-> [!NOTE]
-> For bigger PDF files, we have decided to split the file into batches for the raw data. This allows us to avoid having too much data in memory. The other parts are similar to the Notion caching system.
 
 ### :page_facing_up: Basic file management
 
@@ -95,8 +95,8 @@ The workflow system is composed of 3 agents and 4 steps. The workflow system is 
 - **Query**: This step will use the query agent to get the related information from the data source. The query agent will use the tools that are available to it to get the information. Then it will pass the review step to check if the information is correct or not.
 - **Review**: This step will use the review agent to check if the information is correct or not. The review agent will use the tools that are available to it to check if the information is correct or not. Then it will pass the write step to generate the final answer for the user or directly return the answer to the user.
   
-    > [!NOTE]
-    > The review step can only call a write step 2 times. This is to avoid having too many write steps in the workflow system and infinite loops.
+> [!NOTE]
+> The review step can only call a write step 2 times. This is to avoid having too many write steps in the workflow system and infinite loops.
 
 - **Write**: This step will use the write agent to generate the final answer for the user. The write agent will write the final answer for the user. The write agent will use the tools that are available to it to generate a new answer that will be sent to the review step.
 

@@ -23,15 +23,15 @@ Open WebUI can be installed using pip. To install it, run the following command:
 
 1. Install the package using pip:
 
-```bash
-pip install open-webui
-```
+    ```bash
+    pip install open-webui
+    ```
 
 2. Run the application:
 
-```bash
-python -m open_webui
-```
+    ```bash
+    python -m open_webui
+    ```
 
 Alternatively, you can directly install Open WebUI in a Docker container.
 For example, installing Open WebUI in a Docker container can make it easier to connect it directly to Ollama local models.
@@ -45,6 +45,8 @@ To have more information about the installation of Open WebUI, you can refer to 
 [GitHub - open-webui/open-webui](https://github.com/open-webui/open-webui)
 
 ## :gear: Usage
+
+The following is a quick start guide to help you get started with Open WebUI. It will show you how to use the main features of the application and how to navigate through it.
 
 ### :footprints: First Steps
 
@@ -89,11 +91,14 @@ To add a new tool or function, you can click on the `Discover a tool` button to 
 
 From there you can choose the tool you want to add to your workspace.
 
-N.B. All of the tools are entirely made by community members and are not official Open WebUI tools.
+>[!NOTE]
+> All of the tools are entirely made by community members and are not official Open WebUI tools.
 
-N.B.2 Some of the tools cannot work as the Open WebUI had some important changes in the last months and some of the tools are not updated yet.
+>[!NOTE]
+> Some of the tools cannot work as the Open WebUI had some important changes in the last months and some of the tools are not updated yet
 
-> Tips: when you install your tool, you have to enter the url of your local server by default it is `http://localhost:3000`.
+> [!TIP]
+>  when you install your tool, you have to enter the url of your local server by default it is `http://localhost:3000`.
 
 ### :briefcase: Workspace management and usage
 
@@ -107,7 +112,8 @@ When you are inside a knowledge base, you can add files to your knowledge base b
 
 Open WebUI will automatically parse the file and index it, ready to be queried.
 
-N.B. You cannot add all types of files, but a lot of extensions are supported.
+>[!NOTE]
+> You cannot add all types of files, but a lot of extensions are supported.
 
 If you need to configure in more detail the knowledge base, you can click and go to the `Admin Settings` page and click on the documents page.
 
@@ -146,7 +152,8 @@ This result is a bit disappointing as this model is not as performant, and the r
 Here below is the thought process of the model. We can see that the model has started well but has then lost the meaning of the question and the context.
 ![Open WebUI Knowledge Base Query Thought Process](img/openwebui-knowledge-base-query-thought-process.png)
 
-N.B. using local models is often way slower than using remote models. But local models are free and do not have restrictions or censorship (apart from physical constraints).
+> [!NOTE]
+> Using local models is often way slower than using remote models. But local models are free and do not have restrictions or censorship (apart from physical constraints).
 
 ## :scales: Comparison with LlamaIndex
 

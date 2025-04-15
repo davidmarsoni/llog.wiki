@@ -31,7 +31,7 @@
 
 ## Deployed version of the project
 
-* [Llog](https://flask-app-856673675157.us-central1.run.app/files/view)
+* [Llog](https://flask-app-856673675157.us-central1.run.app)
 
 > [!NOTE]
 > This production is quite slow to avoid costs. Please be patient when using it.

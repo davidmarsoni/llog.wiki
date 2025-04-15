@@ -34,23 +34,23 @@ To be able to use the Google Cloud bucket when you deploy your project, you need
 
 1. Create your service account by running the command below in your terminal.
 
-```bash
-# Grant Storage Object Admin role (for managing objects in buckets)
-gcloud projects add-iam-policy-binding your-project-id \
-  --member="serviceAccount:flask-app-sa@your-project-id.iam.gserviceaccount.com" \
-  --role="roles/storage.objectAdmin"
+    ```bash
+    # Grant Storage Object Admin role (for managing objects in buckets)
+    gcloud projects add-iam-policy-binding your-project-id \
+    --member="serviceAccount:flask-app-sa@your-project-id.iam.gserviceaccount.com" \
+    --role="roles/storage.objectAdmin"
 
-# Grant Storage Admin role (for managing buckets)
-gcloud projects add-iam-policy-binding your-project-id \
-  --member="serviceAccount:flask-app-sa@your-project-id.iam.gserviceaccount.com" \
-  --role="roles/storage.admin"
+    # Grant Storage Admin role (for managing buckets)
+    gcloud projects add-iam-policy-binding your-project-id \
+    --member="serviceAccount:flask-app-sa@your-project-id.iam.gserviceaccount.com" \
+    --role="roles/storage.admin"
 
-# Grant service account user role to yourself
-gcloud iam service-accounts add-iam-policy-binding \
-  flask-app-sa@your-project-id.iam.gserviceaccount.com \
-  --member="user:your-email" \
-  --role="roles/iam.serviceAccountUser"
-```
+    # Grant service account user role to yourself
+    gcloud iam service-accounts add-iam-policy-binding \
+    flask-app-sa@your-project-id.iam.gserviceaccount.com \
+    --member="user:your-email" \
+    --role="roles/iam.serviceAccountUser"
+    ```
 
 N.B: you will need to have the Google Cloud SDK installed on your machine to be able to run the command above.
 

@@ -4,11 +4,11 @@ Llog is a research project focused on integrating large language models with cus
 
 ## Official sentence of the theme
 
-TODO
+**Llamaindex: building context augmented AI assistants**, is a flexible framework for building agentic generative AI applications that allow large language models to work with data in any format. (LLMs, agents, agentic Apps, RAG, generative AI) [CAJ]
 
 ## :computer: Technology Stack
 
-- **Web framework**: Flask
+- **Web framework**: Flask, Tailwind CSS
 - **Query framework**: LlamaIndex, Tavily
 - **LLM models**: OpenAI
 - **Cloud storage**: Google Cloud Storage

@@ -17,7 +17,7 @@ It allows us to create a simple and efficient web application with minimal overh
 This framework, available in Python and TypeScript, allows you the following:
 
 - Query LLMs with data taken from online or local resources through “Context Augmentation”.
-- Make use of agents, extending the reasoning by adding a layer compared to regular LLM prompts. A popular example of this is the Chinese [DeepSeek R1](https://www.deepseek.com/) or OpenAI's [ChatGPT-4o-mini](https://openai.com/index/openai-o3-mini/), which provide a chain-of-thought using said agents.
+- Make use of agents, extending the reasoning by adding a layer compared to regular LLM prompts. A popular example of this is the Chinese [DeepSeek R1](https://www.deepseek.com/) or OpenAI's [ChatGPT-4o-mini](https://platform.openai.com/docs/models/gpt-4o-mini), which provide a chain-of-thought using said agents.
 - Add an additional layer on agents by creating workflows, which use a multitude of steps and agents to complete complex tasks.
 
 ### :mag: Tavily

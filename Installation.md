@@ -109,7 +109,7 @@ To get the Notion integration token, you will need to create a new integration i
 ## :key: Tavily API key
 
 > [!NOTE]
-> Make sure you already have a Tavily account. If you don't have one, you can create one by going to the [Tavily website](https://tavily.us.auth0.com/u/signup).
+> Make sure you already have a Tavily account. If you don't have one, you can create one by going to the [Tavily website](https://tavily.com/).
 
 1. Go to the home page of Tavily by clicking on the link below :
    [Tavily home page](https://app.tavily.com/home)

@@ -148,6 +148,8 @@ OpenAI's Agent System is more focused on providing a comprehensive set of built-
 
 As OpenAI's Agent System is still in its early stages, it may not have all the features and capabilities of LlamaIndex. However, it is a promising framework that has the potential to become a powerful tool for building agentic applications as it offers a lot of interesting features such as multimodal capabilities and built-in tools, guardrails, and observability tools.
 
+OpenAI's
+
 ## :checkered_flag: Conclusion
 
 As we have not dedicated a lot of time to test the OpenAI Agent System, we are not able to provide a complete comparison between the two frameworks. However, we believe that both frameworks could have been used to build our project.

@@ -63,7 +63,7 @@ Once created, you will have to download the JSON file that contains the credenti
 ## :scroll: Notion integration token
 
 > [!NOTE]
-> Make sure you allready have a Notion account. If you don't have one, you can create one by going to the [Notion website](https://www.notion.so/login).
+> Make sure you already have a Notion account. If you don't have one, you can create one by going to the [Notion website](https://www.notion.so/login).
 
 To get the Notion integration token, you will need to create a new integration in your Notion account. To do this, you can follow the steps below:
 
@@ -88,9 +88,9 @@ To get the Notion integration token, you will need to create a new integration i
 ## :key: OpenAI API key
 
 > [!NOTE]
-> Make sure you allready have an OpenAI account. If you don't have one, you can create one by going to the [OpenAI website](https://auth.openai.com/create-account).
+> Make sure you already have an OpenAI account. If you don't have one, you can create one by going to the [OpenAI website](https://auth.openai.com/create-account).
 
-1. go to the folowing link to create to go to the platform page of OpenAI: [OpenAI platform](https://platform.openai.com/)
+1. go to the following link to go to the platform page of OpenAI: [OpenAI platform](https://platform.openai.com/)
 
 2. Create a new project by clicking on the `Create project` button.
 
@@ -109,12 +109,12 @@ To get the Notion integration token, you will need to create a new integration i
 ## :key: Tavily API key
 
 > [!NOTE]
-> Make sure you allready have a Tavily account. If you don't have one, you can create one by going to the [Tavily website](https://tavily.us.auth0.com/u/signup).
+> Make sure you already have a Tavily account. If you don't have one, you can create one by going to the [Tavily website](https://tavily.us.auth0.com/u/signup).
 
 1. Go to the home page of Tavily by clicking on the link below :
    [Tavily home page](https://app.tavily.com/home)
 
-2. Click on the `plus` buton to create a new API key
+2. Click on the `plus` button to create a new API key
 
     ![Create Tavily API key](img/tavily-create-api-key.png)
 

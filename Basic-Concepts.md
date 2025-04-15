@@ -7,7 +7,7 @@ This page is dedicated to the explanation of the basic concepts used in Llog.
 - <a href="#LLMs">LLMs</a>
 - <a href="#Generative_AI">Generative AI</a>
 - <a href="#Agents">Agents</a>
-- <a href="#Agentics_App">Agentics App</a>
+- <a href="#Agentic_App">Agentic App</a>
 - <a href="#RAG_approach">RAG approach</a>
 
 <a name="LLMs" />
@@ -17,7 +17,7 @@ This page is dedicated to the explanation of the basic concepts used in Llog.
 LLM stands for Large Language Model, which is an AI (Artificial Intelligence) model that has been trained on large and varied datasets in order to analyze, process, and generate a corresponding answer to the intent of the user.
 This response will try to mimic the behavior of a real human.
 
-The LLMs are mostly based on neural network algorithms which are a part of deep learning. A neural network is a graph-like representation of a network composed of an input layer, multiple hidden layers, and an output layer. The following schema describes a basic neural network implementation: 
+The LLMs are mostly based on neural network algorithms which are a part of deep learning. A neural network is a graph-like representation of a network composed of an input layer, multiple hidden layers, and an output layer. The following diagram describes a basic neural network implementation: 
 
 ![Neural network](img/neural-network.png)
 
@@ -57,9 +57,9 @@ To address these challenges, AI agents can provide the following strengths:
 2.  **Keeping knowledge up to date:** By integrating with external data sources, APIs, and real-time information retrieval systems, agents let LLMs access fresh knowledge and stay relevant even after their initial training.
 3.  **Memory and adaptation:** Some agents can be designated with specific roles, allowing them to provide more accurate responses.
 
-<a name="Agentics_App" />
+<a name="Agentic_App" />
 
-## :rocket: Agentics App
+## :rocket: Agentic App
 
 An Agentic App is an application powered by combining multiple AI agents, each specialized in one task, enabling dynamic problem-solving and personalized customized interactions to handle complex workflows more easily.
 

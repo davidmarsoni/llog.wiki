@@ -13,7 +13,7 @@ We recommend viewing the different notebooks in the order they are presented bel
 
 ## Pre-setup
 
-In order to help you to run all the notebooks that require the a notion integration token you can copy the folowwing token that will allow you to run the notebooks without having to create your own token.
+In order to help you to run all the notebooks that require the Notion integration token you can copy the following token that will allow you to run the notebooks without having to create your own token.
 
 ```bash
 NOTION_INTEGRATION_TOKEN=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

@@ -28,7 +28,7 @@ The file caching system is similar to the Notion caching system. The only differ
 
 The actual implementation of the file caching system is divided into 2 files inside the folder `services/documents`.
 
-- `pdf.py` will handle the PDF files caching management. The pdf file are parsed using the llamaIndex library.
+- `pdf.py` will handle the PDF files caching management. The PDF files are parsed using the llamaIndex library.
 - `text.py` will handle the text files caching management.
 
 ### :cloud: Cache of the list of files on the Google cloud bucket
@@ -48,13 +48,13 @@ All the cached files are stored in a Google Cloud bucket. The files are stored i
 
 ### :page_facing_up: Basic file management
 
-Our file management system is relatively simple. We have a folder called `cache` that contains all the files that are cached. Each file is stored in a folder that is named after the file name. for most of the query made to the bucket we use a document_service that will handle the query to the bucket and the cache of the files.
+Our file management system is relatively simple. We have a folder called `cache` that contains all the files that are cached. Each file is stored in a folder that is named after the file name. For most of the queries made to the bucket we use a document_service that will handle the query to the bucket and the cache of the files.
 
 ### :file_folder: Virtual folder structure
 
 To be able to manage the files in a more efficient way, we have decided to create a virtual folder structure. This allows us to have a better organization of the files while keeping the files in the same folder.
 
-This way simplify the management of the files when we have to delete or update the files. It also simplifies the get of the indexes and the metadata of the files.
+This way simplifies the management of the files when we have to delete or update the files. It also simplifies getting the indexes and the metadata of the files.
 
 ## :world_map: Route system
 
@@ -64,17 +64,17 @@ To learn more about the route system, you can check the following link:
 
 ## :gear: Services
 
-In our project we use services to handle the different logics part of the project. Like that we can separate the logic of the project from the routes. This allows us to have a better organization of the code and to be able to reuse the code in different parts of the project.
+In our project we use services to handle the different logic parts of the project. Like that we can separate the logic of the project from the routes. This allows us to have a better organization of the code and to be able to reuse the code in different parts of the project.
 
 ## :robot: Agents System
 
-In our project, to be able to respond from complext queries from the user we have implemented an agent workflow system. This system allows us to make the agents communicate with each other to be able to respond to the user.
+In our project, to be able to respond to complex queries from the user we have implemented an agent workflow system. This system allows us to make the agents communicate with each other to be able to respond to the user.
 
 The workflow system is composed of 3 agents and 4 steps. The workflow system is composed of the following steps:
 
 - **Setup**: This step is used to set up the agents and the variables that will be used in the workflow system.
 - **Query**: This step will use the query agent to get the related information from the data source. The query agent will use the tools that are available to it to get the information. Then it will pass the review step to check if the information is correct or not.
-- **Review**: This step will use the review agent to check if the information is correct or not. The review agent will use the tools that are available to it to check if the information is correct or not. Then it will pass the write step to generate the final answer for the user or direcly return the answer to the user.
+- **Review**: This step will use the review agent to check if the information is correct or not. The review agent will use the tools that are available to it to check if the information is correct or not. Then it will pass the write step to generate the final answer for the user or directly return the answer to the user.
   
     > [!NOTE]
     > The review step can only call a write step 2 times. This is to avoid having too many write steps in the workflow system and infinite loops.
@@ -87,7 +87,7 @@ Now that we have explained the workflow system, we will explain the different ag
 Our query agent is a simple agent that has 4 tools that are used to query the data source. The query agent will use the tools that are available to it to get the information from the data source. The query agent will use the tools in the following order:
 
 - **analyze query**: The agent will first check if the query can be answered directly with the data available in history context or if it needs to query the data source. If the query can be answered directly, the agent will return the answer to the review agent. If the query cannot be answered directly, the agent will use the tools that are available to it to get the information from the data source.
-- **metadata search**: The agent will use the metadata search tool to filter the indexes on metadata to get the most relevant indexes. This will allow the agent to get the most relevant indexes for the query. With this step we can get rid of the indexes that are not relevant for the query. This will allow us to have a better performance and to query to many indexes.
+- **metadata search**: The agent will use the metadata search tool to filter the indexes by metadata to get the most relevant indexes. This will allow the agent to get the most relevant indexes for the query. With this step we can get rid of the indexes that are not relevant for the query. This will allow us to have a better performance and to avoid querying too many indexes.
 - **context search**: The agent will use the context search tool to filter the content of the indexes to get the most relevant content. This will allow the agent to get the most relevant content for the query.
 - **web search**: The agent will use the web search tool to search the web with Tavily to get the most relevant content. This will allow the agent to get the most relevant content from the web.
 
@@ -109,7 +109,7 @@ The deployment of the project is done using Google Cloud Run. This allows us to 
 
 ### :cloud: Google cloud bucket setup and configuration
 
-On the google cloud achitecture, we have set up a Google Cloud bucket that is used to store the files that are uploaded by the user. This bucket is used to store the files that are uploaded by the user. The files are stored in a folder called `cache`.
+On the google cloud architecture, we have set up a Google Cloud bucket that is used to store the files that are uploaded by the user. This bucket is used to store the files that are uploaded by the user. The files are stored in a folder called `cache`.
 
 ### :robot: Automatic deployment
 

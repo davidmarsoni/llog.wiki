@@ -22,7 +22,7 @@ Here below is the screenshot taken on the 12th of July 2024 of the OpenAI API pr
 
 ![OpenAi GPT-4o-mini pricing](img/openai-gpt-4o-mini-pricing.png)
 
-To have the current pricing of the OpenAI API you can check the official documentation [here](https://platform.openai.com/docs/models/gpt-4o-mini).
+To see the current pricing of the OpenAI API, you can check the official documentation [here](https://platform.openai.com/docs/models/gpt-4o-mini).
 
 With LlamaIndex, we can also use the OpenAI API to generate the indexes. These indexes are generated using another model of OpenAI called `text-embedding-ada-002`. This model is cheap, and it is a great model for generating the indexes. The cost of this model is 0.1 dollars for 1 million tokens. This is a very low cost compared to the other models of OpenAI.
 
@@ -50,9 +50,9 @@ Google Cloud Run is a serverless container service that allows you to run your d
 
 For our project, as we don't have any real usage of the app by end users, the free tier is enough to cover the cost of the service.
 
-For detailed pricing of the Google Cloud Run you can check the official pricing page [here](https://cloud.google.com/run/pricing).
+For detailed pricing of Google Cloud Run, you can check the official pricing page [here](https://cloud.google.com/run/pricing).
 
-If you want an estimate of the cost of Google Cloud Run, you can use the [Google Cloud Pricing Calculator](https://cloud.google.com/products/calculator). Here, you will have to enter the following parameters :
+If you want an estimate of the cost of Google Cloud Run, you can use the [Google Cloud Pricing Calculator](https://cloud.google.com/products/calculator). Here, you will have to enter the following parameters:
 
 ![Google cloud run calculator](img/google-cloud-run-calculator.png)
 

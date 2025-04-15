@@ -68,12 +68,12 @@ To be able to generate complex metadata for the files, we use a prompt with an O
 The agents part is composed of three agents:
 
 - The query agent, which has 4 tools:
-  - **analyze query**: allow the model to see if the query can be answered directly with the data available in history context or if it needs to query the data source.
-  - **metadata search**: allow the agent to filter the indexes on metadata to get the most relevant indexes.
-  - **context search**: allow the agent to filter the content of the indexes to get the most relevant content.
-  - **web search**: allow the agent to search the web with Tavily to get the most relevant content.
+  - **analyze query**: allows the model to see if the query can be answered directly with the data available in the history context or if it needs to query the data source.
+  - **metadata search**: allows the agent to filter the indexes by metadata to get the most relevant indexes.
+  - **context search**: allows the agent to filter the content of the indexes to get the most relevant content.
+  - **web search**: allows the agent to search the web with Tavily to get the most relevant content.
 - The review agent, which has 3 tools:
-  - **context checker**: allow the agent to check if the generated answer matches the context of the question.
-  - **instruction checker**: allow the agent to check if the generated answer matches the instruction of the question. For example, if the question is to write code, the agent will check if the generated answer is code or not. Or if the user asks to respond in a specific language, the agent will check if the generated answer is in the right language.
-  - **word counter**: allow the agent to check if the number of words generated matches the user request. For example, if the user asks to generate a text of 100 words, the agent will check if the generated answer is 100 words or not.
+  - **context checker**: allows the agent to check if the generated answer matches the context of the question.
+  - **instruction checker**: allows the agent to check if the generated answer matches the instruction of the question. For example, if the question is to write code, the agent will check if the generated answer is code or not. Or if the user asks to respond in a specific language, the agent will check if the generated answer is in the right language.
+  - **word counter**: allows the agent to check if the number of words generated matches the user's request. For example, if the user asks to generate a text of 100 words, the agent will check if the generated answer is 100 words or not.
 - the write agent, which has no tools but has a custom prompt that it has to follow to generate the answer. This agent is used to generate the final answer for the user.

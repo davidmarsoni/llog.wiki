@@ -32,7 +32,7 @@ Here below is the screenshot taken on the 12th of July 2024 of the OpenAI API pr
 
 ![OpenAi text-embedding-ada-002 pricing](img/openai-text-embedding-ada-002-pricing.png)
 
-To have the current pricing of the OpenAI API you can check the official documentation [here](http://platform.openai.com/docs/models/text-embedding-ada-002).
+To see the current pricing of the OpenAI API, you can check the official documentation [here](http://platform.openai.com/docs/models/text-embedding-ada-002).
 
 ## :cloud: Google Cloud Storage
 
@@ -40,7 +40,7 @@ Google Cloud Storage, which is one of the Google solutions to store files, is a 
 
 For our project, we are using a Google Cloud Storage bucket to store the files and indexes. The size of these files isn't really big. For example, the size of the indexes, raw data, and metadata is around 1MB for a 600-page PDF file.
 
-Moreover, the cost of Google Cloud Storage is very low for small amounts of data. For our case, the current cost of Google Cloud Storage for a `europe-west6` (Zurich) region for standard storage is around 0.0025 dollars per GB per month. This is a very low cost for our usage.
+Moreover, the cost of Google Cloud Storage is very low for small amounts of data. For our use case, the current cost of Google Cloud Storage for a `europe-west6` (Zurich) region for standard storage is around 0.0025 dollars per GB per month. This is a very low cost for our usage.
 
 To have the current detailed pricing of the Google Cloud Storage you can check the official pricing page [here](https://cloud.google.com/storage/pricing#europe).
 
@@ -70,4 +70,4 @@ To have a detailed view of the limitations of the Notion API, you can check the 
 
 ## :moneybag: Overall cost
 
-The overall cost of the project is manageable and it is not too expensive. The two most expensive services are the OpenAI API and Artifact Registry. The other services are very cheap, and the free tier is enough to cover the cost of the project. The overall cost of the project is less than 1 dollar per month if we don't deploy the app. If we deploy the app, the cost will be around 5-10 dollars per month depending on the usage of the app.
+The overall cost of the project is manageable and it is not too expensive. The two most expensive services are the OpenAI API and Artifact Registry. The other services are very cheap, and the free tier is enough to cover the cost of the project. The overall cost of the project is less than 1 dollar per month if we don't deploy the app. If we deploy the app, the cost will be around 5–10 dollars per month depending on the usage of the app.

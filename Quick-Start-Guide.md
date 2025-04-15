@@ -8,7 +8,7 @@ The home page of our application. Use the top navigation bar for easy navigation
 ![Home page](img/qsg/home.png)
 
 1. **Home**: Jumps back to the home page.
-2. **Add Files**: Open The Add Files page to upload and cache Notion content or external documents (PDF, TXT, MD).
+2. **Add Files**: Open the Add Files page to upload and cache Notion content or external documents (PDF, TXT, MD).
 3. **See Cached Content**: Open the See Cached Content page to browse, filter, and manage all previously uploaded or cached files.
 4. **AI Assistant**: Open the AI Assistant page to chat with your uploaded content using the Standard Chat or the All Agents.
 
@@ -25,29 +25,28 @@ This page allows you to upload and cache Notion content (pages or databases) and
 2. **Document Upload**: Upload external documents (PDF, TXT or MD) to be used in the AI Assistant.
 3. **Toggle between Notion page and Database**: Select if you want to cache a Notion page or a database.
 4. **Create new Notion Cache**: Create a new Notion cache to be used in the AI Assistant.
-   
 
 ![Add content](img/qsg/add-document.png)
 
 > [!TIP]
-> For really big notion page we recommend exporting the page as a .md file and uploading it as a document. This will make the process much faster and more efficient.
+> For really big Notion pages, we recommend exporting the page as a .md file and uploading it as a document. This will make the process much faster and more efficient.
 
 1. **Drag and drop**: Drag and drop your file from your local computer.
 
 ## :mag: See Cached Content
 
-This page is the page that allows you to browse, filter and manage all the cached content that you have uploaded or cached. You can also delete the cached content from this page.
+This page allows you to browse, filter, and manage all the cached content you have uploaded or cached. You can also delete the cached content from this page.
 
 ![alt text](img/qsg/file-management.png)
 
 > [!NOTE]
-> The name of the file is just there for the visibility. The file is not saved with this name. For that we use a UUID. The name of the file is just there to help you identify the file that you have uploaded or cached. The UUID is used to identify the file in the database and in the AI Assistant.
+> The name of the file is just for visibility. The file is not saved with this name; instead, we use a UUID. The name of the file is just there to help you identify the file that you have uploaded or cached. The UUID is used to identify the file in the database and in the AI Assistant.
 
 1. **Filter**: As this project can really rapidly become a mess with a lot of files, we added a filter to be able to filter the files by name or by other parameters.
 2. **Metadata**: See the metadata of the file. This will show you the metadata of the file that you have uploaded or cached. This will also show you the content of the file that you have uploaded or cached.
-3. **Move**: Move the file to another folder. This will allow you to move the file to another folder that you have created. You can also create a new folder from this page.
+3. **Move**: Move the file to another folder. This allows you to move the file to another folder you have created. You can also create a new folder from this page.
 4. **Refresh**: Refresh a Notion page or database. This will allow you to refresh the Notion page or database that you have cached.
-5. **Delete**: Delete the file that you have uploaded or cached. This will allow you to delete the file that you have uploaded or cached.
+5. **Delete**: Delete the file that you have uploaded or cached. This allows you to delete the file you have uploaded or cached.
 
 ## :open_file_folder: Folder Management
 
@@ -90,7 +89,7 @@ This page allows you to see the metadata of the file that you have uploaded or c
 4. **Choice of the Assistant Type**: Choose the type of the AI Assistant that you want to use. You can choose between the Standard Chat and the All Agents.
 
     > [!IMPORTANT]
-    > The All agent is like a deep research assistant. It will use multiple agents to generate the answer. This will take more time to generate the answer but it will be more precise and more detailed. This mode can also search information in the web to generate the answer.
+    > The All Agents mode is like a deep research assistant. It will use multiple agents to generate the answer. This will take more time to generate the answer but it will be more precise and more detailed. This mode can also search information in the web to generate the answer.
 
 5. **Send**: Send the message to the AI Assistant. This will send the message to the AI Assistant and it will generate the answer.
 
@@ -101,8 +100,8 @@ This page allows you to see the metadata of the file that you have uploaded or c
 > The AI chatbot will always take your history of the current chat into account. This means that if you ask a question, the AI Assistant will take into account all the previous questions and answers to generate the answer. If you don't want to use the history of the chat, you can just refresh the page and it will reset the chat. This will also reset the AI Assistant and it will not take into account the previous questions and answers.
 
 > [!NOTE]
-> The AI Assistant is able to make your markdown formatted response. This means that if you ask a question, the AI Assistant will generate the answer in markdown format.
+> The AI Assistant is able to make your response in markdown format. This means that if you ask a question, the AI Assistant will generate the answer in markdown format.
 
 >[!TIP]
-> The AI Assistant can respond to some of your instructions like the number of words in the answer.
+> The AI Assistant can respond to some of your instructions, such as the number of words in the answer.
 > For example, you can ask the AI Assistant to generate a summary of a document and to limit the number of words to 100. The AI Assistant will take this into account and will generate the answer with the number of words that you have asked.

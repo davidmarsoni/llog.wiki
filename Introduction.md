@@ -20,4 +20,4 @@ For detailed information about our technology choices and architecture, see the 
 
 The main goal of this project is to understand the fundamentals of using LLMs and RAG approaches. To do this, we must be familiar with the LlamaIndex framework and the OpenAI API.
 
-This project is mostly about prototyping and testing the integration of LLMs with customized data sources. The goal is to understand how to use LLMs and RAG approaches to build intelligent information retrieval and processing systems using agent systems.
+This project is primarily about prototyping and testing the integration of LLMs with customized data sources. The goal is to understand how to use LLMs and RAG approaches to build intelligent information retrieval and processing systems using agent systems.

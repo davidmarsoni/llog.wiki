@@ -2,6 +2,25 @@ This section contains detailed explanations about the different configuration se
 
 ## :clipboard: Table of Contents
 
+- [:clipboard: Table of Contents](#clipboard-table-of-contents)
+- [:floppy\_disk: Caching system](#floppy_disk-caching-system)
+  - [:memo: Notion caching system](#memo-notion-caching-system)
+  - [:file\_folder: File caching system](#file_folder-file-caching-system)
+  - [:cloud: Cache of the list of files on the Google cloud bucket](#cloud-cache-of-the-list-of-files-on-the-google-cloud-bucket)
+- [:wrench: Management of the cached files](#wrench-management-of-the-cached-files)
+  - [:page\_facing\_up: Basic file management](#page_facing_up-basic-file-management)
+  - [:file\_folder: Virtual folder structure](#file_folder-virtual-folder-structure)
+- [:world\_map: Route system](#world_map-route-system)
+- [:gear: Services](#gear-services)
+- [:robot: Agents System](#robot-agents-system)
+  - [:mag\_right: Querying agent](#mag_right-querying-agent)
+  - [:pencil2: Write agent](#pencil2-write-agent)
+  - [:eyes: Review agent](#eyes-review-agent)
+- [:rocket: Deployment](#rocket-deployment)
+  - [:cloud: Google cloud bucket setup and configuration](#cloud-google-cloud-bucket-setup-and-configuration)
+  - [:robot: Automatic deployment](#robot-automatic-deployment)
+  - [:whale: Docker configuration](#whale-docker-configuration)
+
 ## :floppy_disk: Caching system
 
 For our project, we have decided to create a custom caching system that has allowed us to store all the content inside a Google Cloud bucket.
